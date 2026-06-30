@@ -387,8 +387,8 @@ class DatabaseSeeder extends Seeder
                      ]);
                 $role = Role::find(1);
                 $user->syncRoles($role);
-                $permissions = $user->getPermissionsViaRoles()->pluck('name');
-                $user->givePermissionTo($permissions);
+                // $permissions = $user->getPermissionsViaRoles()->pluck('name');
+                // $user->givePermissionTo($permissions);
          }
     }
 }
