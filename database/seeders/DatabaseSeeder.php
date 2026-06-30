@@ -20,7 +20,11 @@ class DatabaseSeeder extends Seeder
     public function run()
     {
         $this->call([
-            MasterDistributorSeeder::class,
+            ReferenceDataSeeder::class,       // 01 — master/reference tables (2.7 MB)
+            UsersCustomersSeeder::class,       // 02 — users, customers, beats, wallets (30 MB)
+            OrdersAttendanceSeeder::class,     // 03 — orders, attendance, expenses (31 MB)
+            DealsTransactionsSeeder::class,    // 04 — deal_ins, transactions, survey (23 MB)
+            VisitsCheckInsSeeder::class,       // 05 — visit_reports, check_in, notifications (79 MB)
         ]);
         
         if(DB::table('permissions')->count() == 0)
