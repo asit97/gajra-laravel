@@ -16,8 +16,8 @@ return new class extends Migration
         Schema::create('holidays', function (Blueprint $table) {
             $table->id();
             $table->string('active',1)->default('Y');
-            $table->longText('name')->index()->nullable();
-            $table->longText('holiday_date')->nullable();
+            $table->string('name', 500)->index()->nullable();
+            $table->string('holiday_date', 50)->nullable();
             $table->unsignedBigInteger('branch')->unsigned()->index()->nullable();
             $table->unsignedBigInteger('created_by')->unsigned()->index()->nullable();
             $table->unsignedBigInteger('updated_by')->unsigned()->index()->nullable();

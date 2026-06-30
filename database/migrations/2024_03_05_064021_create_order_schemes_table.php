@@ -17,7 +17,7 @@ return new class extends Migration
             $table->id();
             $table->string('active',1)->default('Y');
             $table->string('scheme_name',250)->index();
-            $table->longText('scheme_description')->index()->nullable();
+            $table->string('scheme_description', 1000)->index()->nullable();
             $table->date('start_date')->index();
             $table->date('end_date')->index();
             $table->string('customer_type')->nullable();
