@@ -17,7 +17,7 @@ return new class extends Migration
             $table->id();
             $table->string('active',1)->default('Y');
             $table->string('scheme_name',250)->index();
-            $table->longText('scheme_description')->nullable();
+            $table->string('scheme_description', 1000)->nullable();
             $table->date('start_date')->index();
             $table->date('end_date')->index();
             $table->string('customer_type')->nullable();
@@ -30,7 +30,7 @@ return new class extends Migration
             $table->string('division')->nullable();
             $table->bigInteger('minimum')->index()->nullable();
             $table->bigInteger('maximum')->index()->nullable();
-            $table->index(['scheme_description(255)']);
+            $table->index('scheme_description');
             $table->timestamps();
         });
     }
