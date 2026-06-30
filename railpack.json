@@ -2,5 +2,22 @@
   "$schema": "https://schema.railpack.com",
   "packages": {
     "php": "8.3"
+  },
+  "php": {
+    "extensions": [
+      "pdo_mysql",
+      "mysql",
+      "redis",
+      "mbstring",
+      "xml",
+      "curl",
+      "zip",
+      "gd",
+      "bcmath",
+      "tokenizer",
+      "fileinfo",
+      "openssl",
+      "pcntl"
+    ]
   }
 }
