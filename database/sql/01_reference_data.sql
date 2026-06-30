@@ -23,7 +23,8 @@
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `departments` WRITE;
 /*!40000 ALTER TABLE `departments` DISABLE KEYS */;
-INSERT INTO `departments` (`id`, `active`, `name`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','Sales & Marketing',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03'),
+INSERT INTO `departments` VALUES
+(1,'Y','Sales & Marketing',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03'),
 (2,'Y','HR',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03');
 /*!40000 ALTER TABLE `departments` ENABLE KEYS */;
 UNLOCK TABLES;
@@ -37,7 +38,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `statuses` WRITE;
 /*!40000 ALTER TABLE `statuses` DISABLE KEYS */;
-INSERT INTO `statuses` (`id`, `active`, `status_name`, `display_name`, `status_message`, `module`, `created_by`, `updated_by`, `created_at`, `updated_at`, `deleted_at`) VALUES (1,'Y','Validated','Validated','Validated','Customer',3,NULL,'2022-08-30 01:09:53','2022-08-30 01:09:53',NULL),
+INSERT INTO `statuses` VALUES
+(1,'Y','Validated','Validated','Validated','Customer',3,NULL,'2022-08-30 01:09:53','2022-08-30 01:09:53',NULL),
 (2,'Y','Wrong Number','Wrong Number','Wrong Number','Customer',3,NULL,'2022-10-03 01:09:44','2022-10-03 01:09:44',NULL);
 /*!40000 ALTER TABLE `statuses` ENABLE KEYS */;
 UNLOCK TABLES;
@@ -51,7 +53,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `categories` WRITE;
 /*!40000 ALTER TABLE `categories` DISABLE KEYS */;
-INSERT INTO `categories` (`id`, `active`, `ranking`, `category_name`, `category_image`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y',1,'DIFFERENTIAL RANGE','category/category420220819053154.jpg',3,NULL,NULL,'2022-08-18 07:23:05','2022-08-19 00:01:55'),
+INSERT INTO `categories` VALUES
+(1,'Y',1,'DIFFERENTIAL RANGE','category/category420220819053154.jpg',3,NULL,NULL,'2022-08-18 07:23:05','2022-08-19 00:01:55'),
 (2,'Y',2,'PRODUCT DIVISION (NON GEARS)','category/category420220819052948.jpg',3,NULL,NULL,'2022-08-18 07:23:22','2022-08-18 23:59:48'),
 (3,'Y',3,'TRANSMISSION RANGE','category/category420220819052306.jpg',3,NULL,NULL,'2022-08-18 07:23:37','2022-08-18 23:53:06');
 /*!40000 ALTER TABLE `categories` ENABLE KEYS */;
@@ -66,7 +69,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `designations` WRITE;
 /*!40000 ALTER TABLE `designations` DISABLE KEYS */;
-INSERT INTO `designations` (`id`, `active`, `designation_name`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','ASM',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03'),
+INSERT INTO `designations` VALUES
+(1,'Y','ASM',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03'),
 (2,'Y','ZSM',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03'),
 (3,'Y','EXEC',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03'),
 (4,'Y','NH',NULL,NULL,NULL,'2026-04-20 20:40:03','2026-04-20 20:40:03');
@@ -82,7 +86,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `roles` WRITE;
 /*!40000 ALTER TABLE `roles` DISABLE KEYS */;
-INSERT INTO `roles` (`id`, `name`, `guard_name`, `created_at`, `updated_at`) VALUES (1,'superadmin','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
+INSERT INTO `roles` VALUES
+(1,'superadmin','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
 (2,'Admin','web','2022-10-20 02:35:18','2022-10-20 02:35:18'),
 (3,'ZSM','web','2022-10-20 02:43:17','2022-10-20 02:43:17'),
 (4,'ASM','web','2022-10-20 02:48:22','2022-10-20 02:48:22'),
@@ -99,7 +104,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `customer_types` WRITE;
 /*!40000 ALTER TABLE `customer_types` DISABLE KEYS */;
-INSERT INTO `customer_types` (`id`, `active`, `customertype_name`, `type_name`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','Distributor','distributor',1,NULL,NULL,'2022-08-01 04:08:43','2022-08-01 04:08:43'),
+INSERT INTO `customer_types` VALUES
+(1,'Y','Distributor','distributor',1,NULL,NULL,'2022-08-01 04:08:43','2022-08-01 04:08:43'),
 (2,'Y','Retailer','dealer',1,3,NULL,'2022-08-01 04:08:59','2024-10-18 06:52:10'),
 (3,'Y','Stockist','retailer',1,1,NULL,'2022-08-01 04:09:14','2022-08-22 03:43:25'),
 (4,'Y','Mechanic','mechanic',1,NULL,NULL,'2022-08-01 04:16:53','2022-08-01 04:16:53'),
@@ -117,7 +123,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `fields` WRITE;
 /*!40000 ALTER TABLE `fields` DISABLE KEYS */;
-INSERT INTO `fields` (`id`, `active`, `ranking`, `field_name`, `field_type`, `is_required`, `is_multiple`, `label_name`, `placeholder`, `module`, `created_by`, `created_at`, `updated_at`) VALUES (1,'Y',1,'Reason for Not dealing with gajra','Checkbox','1','0','Reason for Not dealing with gajra','Reason for Not dealing with gajra','1',3,'2022-09-13 07:00:38','2023-09-20 11:36:26'),
+INSERT INTO `fields` VALUES
+(1,'Y',1,'Reason for Not dealing with gajra','Checkbox','1','0','Reason for Not dealing with gajra','Reason for Not dealing with gajra','1',3,'2022-09-13 07:00:38','2023-09-20 11:36:26'),
 (2,'Y',1,'Reason for Not dealing with gajra','Checkbox','1','0','Reason for Not dealing with gajra','Reason for Not dealing with gajra','6',3,'2022-09-13 07:04:38','2023-09-20 11:36:19'),
 (3,'Y',1,'Reason for Not dealing with gajra','Checkbox','1','0','Reason for Not dealing with gajra','Reason for Not dealing with gajra','3',3,'2022-09-13 07:06:13','2023-09-20 11:36:11'),
 (4,'Y',1,'Reason for Not dealing with gajra','Checkbox','1','0','Reason for Not dealing with gajra','Reason for Not dealing with gajra','4',3,'2022-09-13 07:11:57','2023-09-20 11:36:02'),
@@ -136,7 +143,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `brands` WRITE;
 /*!40000 ALTER TABLE `brands` DISABLE KEYS */;
-INSERT INTO `brands` (`id`, `active`, `brand_name`, `brand_image`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','Tata','brands/brand220220818121434.png',3,NULL,NULL,'2022-08-18 06:44:03','2022-08-18 06:44:34'),
+INSERT INTO `brands` VALUES
+(1,'Y','Tata','brands/brand220220818121434.png',3,NULL,NULL,'2022-08-18 06:44:03','2022-08-18 06:44:34'),
 (2,'Y','Leyland','brands/brand220220818121520.jpg',3,NULL,NULL,'2022-08-18 06:45:20','2022-08-18 06:45:20'),
 (3,'Y','Gajra','brands/brand320220818121606.jpg',3,NULL,NULL,'2022-08-18 06:46:06','2022-08-18 06:46:06'),
 (4,'Y','Mahindra & Mahindra','brands/brand420220818122606.png',3,NULL,NULL,'2022-08-18 06:56:06','2022-08-18 06:56:06'),
@@ -158,7 +166,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `visit_types` WRITE;
 /*!40000 ALTER TABLE `visit_types` DISABLE KEYS */;
-INSERT INTO `visit_types` (`id`, `active`, `type_name`, `created_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','Counter Closed',NULL,NULL,'2022-08-04 02:01:48','2022-08-04 02:01:48'),
+INSERT INTO `visit_types` VALUES
+(1,'Y','Counter Closed',NULL,NULL,'2022-08-04 02:01:48','2022-08-04 02:01:48'),
 (2,'Y','New Visit',NULL,NULL,'2022-08-04 07:00:37','2022-08-04 07:00:37'),
 (3,'Y','General Visit',NULL,NULL,'2022-08-04 07:00:45','2022-08-04 07:00:45'),
 (4,'Y','Visit With ZSM',NULL,NULL,'2022-08-04 07:00:55','2022-08-04 07:00:55'),
@@ -181,7 +190,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `states` WRITE;
 /*!40000 ALTER TABLE `states` DISABLE KEYS */;
-INSERT INTO `states` (`id`, `active`, `state_name`, `country_id`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`, `gst_code`) VALUES (1,'Y','Andaman And Nicobar',1,2,NULL,NULL,'2020-09-02 12:46:26','2020-09-02 12:46:26',NULL),
+INSERT INTO `states` VALUES
+(1,'Y','Andaman And Nicobar',1,2,NULL,NULL,'2020-09-02 12:46:26','2020-09-02 12:46:26',NULL),
 (2,'Y','Andhra Pradesh',1,2,NULL,NULL,'2020-09-02 12:46:26','2020-09-02 12:46:26',NULL),
 (3,'Y','Arunachal Pradesh',1,2,NULL,NULL,'2020-09-02 12:46:26','2020-09-02 12:46:26',NULL),
 (4,'Y','Assam',1,2,NULL,NULL,'2020-09-02 12:46:26','2020-09-02 12:46:26',NULL),
@@ -230,7 +240,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `expenses_types` WRITE;
 /*!40000 ALTER TABLE `expenses_types` DISABLE KEYS */;
-INSERT INTO `expenses_types` (`id`, `name`, `rate`, `is_active`, `allowance_type_id`, `payroll_id`, `grade`, `city_class`, `created_at`, `updated_at`) VALUES (1,'Bus & Train',0.00,1,2,'GGPL','EXECUTIVE',NULL,'2025-04-09 12:46:28','2025-04-30 10:12:30'),
+INSERT INTO `expenses_types` VALUES
+(1,'Bus & Train',0.00,1,2,'GGPL','EXECUTIVE',NULL,'2025-04-09 12:46:28','2025-04-30 10:12:30'),
 (2,'Hotel A-CLASS',0.00,1,2,'GGPL','EXECUTIVE',NULL,'2025-04-09 12:46:56','2025-04-30 09:19:20'),
 (3,'Hotel B-CLASS',0.00,1,2,'GGPL','EXECUTIVE',NULL,'2025-04-16 12:43:43','2025-04-30 09:19:41'),
 (4,'Hotel C-CLASS',0.00,1,2,'GGPL','EXECUTIVE',NULL,'2025-04-16 12:44:21','2025-04-30 09:20:01'),
@@ -280,7 +291,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `countries` WRITE;
 /*!40000 ALTER TABLE `countries` DISABLE KEYS */;
-INSERT INTO `countries` (`id`, `active`, `country_name`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','India',2,NULL,NULL,'2020-09-11 12:45:59','2020-09-11 12:45:59'),
+INSERT INTO `countries` VALUES
+(1,'Y','India',2,NULL,NULL,'2020-09-11 12:45:59','2020-09-11 12:45:59'),
 (2,'Y','Afghanistan',2,NULL,NULL,'2020-09-11 12:45:59','2020-09-11 12:45:59'),
 (3,'Y','Albania',2,NULL,NULL,'2020-09-11 12:45:59','2020-09-11 12:45:59'),
 (4,'Y','Algeria',2,NULL,NULL,'2020-09-11 12:45:59','2020-09-11 12:45:59'),
@@ -542,7 +554,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `permissions` WRITE;
 /*!40000 ALTER TABLE `permissions` DISABLE KEYS */;
-INSERT INTO `permissions` (`id`, `name`, `guard_name`, `created_at`, `updated_at`) VALUES (1,'dashboard_access','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
+INSERT INTO `permissions` VALUES
+(1,'dashboard_access','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
 (2,'permission_access','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
 (3,'permission_create','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
 (4,'role_access','users','2022-10-17 03:26:59','2022-10-17 03:26:59'),
@@ -894,7 +907,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `role_has_permissions` WRITE;
 /*!40000 ALTER TABLE `role_has_permissions` DISABLE KEYS */;
-INSERT INTO `role_has_permissions` (`permission_id`, `role_id`) VALUES (1,1),
+INSERT INTO `role_has_permissions` VALUES
+(1,1),
 (2,1),
 (3,1),
 (4,1),
@@ -1431,7 +1445,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `subcategories` WRITE;
 /*!40000 ALTER TABLE `subcategories` DISABLE KEYS */;
-INSERT INTO `subcategories` (`id`, `active`, `ranking`, `subcategory_name`, `subcategory_image`, `category_id`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (59,'Y',1,'GBS-1150','',3,3,NULL,NULL,'2022-08-19 05:46:40','2022-08-19 05:46:40'),
+INSERT INTO `subcategories` VALUES
+(59,'Y',1,'GBS-1150','',3,3,NULL,NULL,'2022-08-19 05:46:40','2022-08-19 05:46:40'),
 (60,'Y',2,'GBS-680 / 750','',3,3,NULL,NULL,'2022-08-19 05:46:40','2022-08-19 05:46:40'),
 (61,'Y',3,'GBS 750 KEY WAY TYPE GEARS','',3,3,NULL,NULL,'2022-08-19 05:46:40','2022-08-19 05:46:40'),
 (62,'Y',4,'GBS-600','',3,3,NULL,NULL,'2022-08-19 05:46:40','2022-08-19 05:46:40'),
@@ -1545,7 +1560,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `master_distributors` WRITE;
 /*!40000 ALTER TABLE `master_distributors` DISABLE KEYS */;
-INSERT INTO `master_distributors` (`id`, `legal_name`, `trade_name`, `distributor_code`, `category`, `business_status`, `business_start_date`, `shop_image`, `profile_image`, `contact_person`, `designation`, `mobile`, `alternate_mobile`, `email`, `secondary_email`, `billing_address`, `billing_city`, `billing_district`, `billing_state`, `billing_country`, `billing_pincode`, `shipping_address`, `shipping_city`, `shipping_district`, `shipping_state`, `shipping_country`, `shipping_pincode`, `sales_zone`, `area_territory`, `beat_route`, `market_classification`, `competitor_brands`, `gst_number`, `pan_number`, `registration_type`, `documents`, `bank_name`, `account_holder`, `account_number`, `ifsc`, `branch_name`, `credit_limit`, `credit_days`, `avg_monthly_purchase`, `outstanding_balance`, `preferred_payment_method`, `cancelled_cheque`, `monthly_sales`, `product_categories`, `secondary_sales_required`, `last_12_months_sales`, `sales_executive_id`, `supervisor_id`, `customer_segment`, `weekly_tai_alert`, `target_vs_achievement`, `schemes_updates`, `new_launch_update`, `payment_alert`, `pending_orders`, `inventory_status`, `turnover`, `staff_strength`, `vehicles_capacity`, `area_coverage`, `other_brands_handled`, `warehouse_size`, `created_at`, `updated_at`, `mou_file`, `same_as_billing`, `created_by`, `beat_id`, `gps_location`) VALUES (1009,'Hi Tek Products Marketing - Ranchi-Ranchi','Hi Tek Products Marketing - Ranchi-Ranchi','GJDIST0002','Distributor','Active','2022-08-23','','customers/customer_54.jpg','Ashish Nemani','Proprietor','919835150100',NULL,'hitek9@yahoo.com',NULL,'203/A6 Kamla Kant lane, Harmu Road, Ranchi, Harmu Road, Harmu Road, Ranchi, Ranchi, Jharkhand, India, 834001','Ranchi','Ranchi','Jharkhand','India','834001','203/A6 Kamla Kant lane, Harmu Road, Ranchi, Harmu Road, Harmu Road, Ranchi, Ranchi, Jharkhand, India, 834001','Ranchi','Ranchi','Jharkhand','India','834001','','',NULL,'',NULL,'20AAGPN6984J1ZE','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:23:26','2026-04-22 15:27:15',NULL,1,18,NULL,NULL),
+INSERT INTO `master_distributors` VALUES
+(1009,'Hi Tek Products Marketing - Ranchi-Ranchi','Hi Tek Products Marketing - Ranchi-Ranchi','GJDIST0002','Distributor','Active','2022-08-23','','customers/customer_54.jpg','Ashish Nemani','Proprietor','919835150100',NULL,'hitek9@yahoo.com',NULL,'203/A6 Kamla Kant lane, Harmu Road, Ranchi, Harmu Road, Harmu Road, Ranchi, Ranchi, Jharkhand, India, 834001','Ranchi','Ranchi','Jharkhand','India','834001','203/A6 Kamla Kant lane, Harmu Road, Ranchi, Harmu Road, Harmu Road, Ranchi, Ranchi, Jharkhand, India, 834001','Ranchi','Ranchi','Jharkhand','India','834001','','',NULL,'',NULL,'20AAGPN6984J1ZE','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:23:26','2026-04-22 15:27:15',NULL,1,18,NULL,NULL),
 (1010,'Auto Sales India Ltd - Guwahati-Guwahati','Auto Sales India Ltd - Guwahati-Guwahati','GJDIST0001','Distributor','Active','2022-08-20','','customers/profile_3220220830061019.jpeg','Tushar Chamaria','Proprietor','919864022751',NULL,'',NULL,'M.G. Road, Commerce Building, Fancy Bazar, Guwahati, GUWAHATI, GUWAHATI, Guwahati, Kamrup Metropolitan, Assam, India, 781001','Guwahati','Kamrup Metropolitan','Assam','India','781001','M.G. Road, Commerce Building, Fancy Bazar, Guwahati, GUWAHATI, GUWAHATI, Guwahati, Kamrup Metropolitan, Assam, India, 781001','Guwahati','Kamrup Metropolitan','Assam','India','781001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:23:40','2026-04-22 15:27:15',NULL,1,20,NULL,NULL),
 (1011,'Ggs India Tradwing Pvt Ltd Jabalpur-Jabalpur','Ggs India Tradwing Pvt Ltd Jabalpur-Jabalpur','GJDIST0003','Distributor','Active','2022-08-26','','customers/customer_221.jpg','Mr Ravi Upadhyay','Proprietor','7614924967',NULL,'',NULL,'Vijay Nagar Jabalpur, Jabalpur, Jabalpur, Jabalpur, Madhya Pradesh, India, 482003','Jabalpur','Jabalpur','Madhya Pradesh','India','482003','Vijay Nagar Jabalpur, Jabalpur, Jabalpur, Jabalpur, Madhya Pradesh, India, 482003','Jabalpur','Jabalpur','Madhya Pradesh','India','482003','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:23:40','2026-04-22 15:27:15',NULL,1,28,NULL,NULL),
 (1012,'Pankaj Auto Mobile-Kanpur','Pankaj Auto Mobile-Kanpur','GJDIST0004','Distributor','Active','2022-08-27','','customers/customer_384.jpg','Pankaj Manchanda','Proprietor','8874837218',NULL,'',NULL,'15C Second Floor, Gulati Market, Kanpur  Dehat, Kanpur Dehat, Uttar Pradesh, India, 208001','Kanpur  Dehat','Kanpur Dehat','Uttar Pradesh','India','208001','15C Second Floor, Gulati Market, Kanpur  Dehat, Kanpur Dehat, Uttar Pradesh, India, 208001','Kanpur  Dehat','Kanpur Dehat','Uttar Pradesh','India','208001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,14,NULL,NULL),
@@ -1588,7 +1604,8 @@ INSERT INTO `master_distributors` (`id`, `legal_name`, `trade_name`, `distributo
 (1049,'Ma Tarini Auto Spares-ROURKELA','Ma Tarini Auto Spares-ROURKELA','GJDIST0041','Distributor','Active','2022-09-22','','customers/customer_4113.jpg','Ji. Sanjay','Proprietor','919338675465',NULL,'',NULL,'rourkela, chend colony, phase 1, chend colony, phase 1, ROURKELA, Rourkela, Orissa, 769015','ROURKELA','Rourkela','Orissa','India','769015','rourkela, chend colony, phase 1, chend colony, phase 1, ROURKELA, Rourkela, Orissa, 769015','ROURKELA','Rourkela','Orissa','India','769015','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,17,NULL,NULL),
 (1050,'Speedaway pvt ltd ERODE','Speedaway pvt ltd ERODE','GJDIST0042','Distributor','Active','2023-01-23','','customers/f7ylR1KE7cABzw4sqwzv50z0ENULW0jeM7u55WQH.jpg','Karthi','Proprietor','9841737595',NULL,'',NULL,'MOOLAPATTRAI PARK ROAD, ERODE, Erode, Erode, Tamil Nadu, India, 638001','Erode','Erode','Tamil Nadu','India','638001','MOOLAPATTRAI PARK ROAD, ERODE, Erode, Erode, Tamil Nadu, India, 638001','Erode','Erode','Tamil Nadu','India','638001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,91,NULL,NULL),
 (1051,'Black Stone Engineering-ROURKELA','Black Stone Engineering-ROURKELA','GJDIST0043','Distributor','Active','2022-09-23','','customers/customer_4298.jpg','Ji. Jitu','Proprietor','919178642357',NULL,'',NULL,'rourkela, vedvyaas chowk, vedvyaas chowk, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','rourkela, vedvyaas chowk, vedvyaas chowk, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,17,NULL,NULL),
-(1052,'Sanjivani Auto Cop.-ROURKELA','Sanjivani Auto Cop.-ROURKELA','GJDIST0044','Distributor','Active','2022-09-23','','customers/customer_4379.jpg','Prashant Mishra','Proprietor','917978716072',NULL,'',NULL,'rourkela, tci chok, tci chok, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','rourkela, tci chok, tci chok, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,17,NULL,NULL),
+(1052,'Sanjivani Auto Cop.-ROURKELA','Sanjivani Auto Cop.-ROURKELA','GJDIST0044','Distributor','Active','2022-09-23','','customers/customer_4379.jpg','Prashant Mishra','Proprietor','917978716072',NULL,'',NULL,'rourkela, tci chok, tci chok, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','rourkela, tci chok, tci chok, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,17,NULL,NULL);
+INSERT INTO `master_distributors` VALUES
 (1053,'Neeraj Enterprises-Mandideep','Neeraj Enterprises-Mandideep','GJDIST0045','Distributor','Active','2022-09-24','','customers/customer_4413.jpg','Ji. Mr.Neeraj','Proprietor','919039131041',NULL,'',NULL,'Mandideep, Mandideep, Mandideep, Mandideep, Raisen, Madhya Pradesh, India, 462046','Mandideep','Raisen','Madhya Pradesh','India','462046','Mandideep, Mandideep, Mandideep, Mandideep, Raisen, Madhya Pradesh, India, 462046','Mandideep','Raisen','Madhya Pradesh','India','462046','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,26,NULL,NULL),
 (1054,'V-Sons Distributors - Nagpur','V-Sons Distributors - Nagpur','GJDIST0046','Distributor','Active','2022-09-24','','customers/1hMHPWNvVJS8qv30LjOWNGQt3eiFY0neCrXVB41F.jpg','Mr Hemant Jindal','Proprietor','9822239011',NULL,'hjindal@vsons.co.in',NULL,'Vishwas Nagar mudkhed road wajegaon nanded, Nanded wahegon, Nanded, Nanded, Maharashtra, India, 440016','Nanded','Nanded','Maharashtra','India','431601','Vishwas Nagar mudkhed road wajegaon nanded, Nanded wahegon, Nanded, Nanded, Maharashtra, India, 440016','Nanded','Nanded','Maharashtra','India','431601','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,22,NULL,NULL),
 (1055,'Tirupati Traders-ROURKELA','Tirupati Traders-ROURKELA','GJDIST0047','Distributor','Active','2022-09-24','','customers/customer_4587.jpg','Ji. Suresh','Proprietor','918093131332',NULL,'',NULL,'rourkela, new bus stand, new bus stand, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','rourkela, new bus stand, new bus stand, ROURKELA, Rourkela, Orissa, India, 769001','ROURKELA','Rourkela','Orissa','India','769001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:15',NULL,1,17,NULL,NULL),
@@ -1632,7 +1649,8 @@ INSERT INTO `master_distributors` (`id`, `legal_name`, `trade_name`, `distributo
 (1093,'V-Sons Distributors - Aurangabad','V-Sons Distributors - Aurangabad','GJDIST0085','Distributor','Active','2022-11-24','','customers/QIXgcHFEfkUQSLGPFq17qC3aHucbspdfLFZSd898.jpg','Mr Hemant Jindal','Proprietor','+918799966574',NULL,'',NULL,'Plot no c-202  MIDC waluj aurangabad, Waluz aurnagabad, Aurangabad MH, Aurangabad, Maharashtra, India, 431001','Aurangabad MH','Aurangabad','Maharashtra','India','431001','Plot no c-202  MIDC waluj aurangabad, Waluz aurnagabad, Aurangabad MH, Aurangabad, Maharashtra, India, 431001','Aurangabad MH','Aurangabad','Maharashtra','India','431001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:21','2026-04-22 15:27:16',NULL,1,22,NULL,NULL),
 (1094,'Ankur Sales-Siliguri','Ankur Sales-Siliguri','GJDIST0086','Distributor','Active','2022-11-28','','customers/IhkQic2UMjMWiDuYUKLogIejlan8pO3ykhNU4LJr.jpg','Sisir Da','Proprietor','919832010731',NULL,'',NULL,'khaprail more matigarha, matigarha, matigarha, Siliguri, Darjeeling, West Bengal, 734009','Siliguri','Darjeeling','West Bengal','India','734009','khaprail more matigarha, matigarha, matigarha, Siliguri, Darjeeling, West Bengal, 734009','Siliguri','Darjeeling','West Bengal','India','734009','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,43,NULL,NULL),
 (1095,'Mauaim Mech-Dagarua','Mauaim Mech-Dagarua','GJDIST0087','Distributor','Active','2022-12-07','','customers/1kCRhgsjunfG1RSxWjMIjpHPlZvDOmsXa88epXiL.jpg','Mausim Mech','Proprietor','917479827765',NULL,'',NULL,'Gulabbagh,purnea, Gulabbagh,purnea, Gulabbagh,purnea, Dagarua, Purnia, Bihar, India, 854326','Dagarua','Purnia','Bihar','India','854326','Gulabbagh,purnea, Gulabbagh,purnea, Gulabbagh,purnea, Dagarua, Purnia, Bihar, India, 854326','Dagarua','Purnia','Bihar','India','854326','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,21,NULL,NULL),
-(1096,'Sri Kailash Diesel (Opc) Pvt. Ltd.-Cuttack','Sri Kailash Diesel (Opc) Pvt. Ltd.-Cuttack','GJDIST0088','Distributor','Active','2022-12-10','','customers/OUycXQKJn79k5eYW7KRPSIYnipcRHj19wnbyZTMw.jpg','Prabhat Kumar','Proprietor','919937172317',NULL,'',NULL,'nimpur NH 16 jagatpur cuttuck, jagatpur, jagatpur, Cuttack, Cuttack, Orissa, India, 754021','Cuttack','Cuttack','Orissa','India','754021','nimpur NH 16 jagatpur cuttuck, jagatpur, jagatpur, Cuttack, Cuttack, Orissa, India, 754021','Cuttack','Cuttack','Orissa','India','754021','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,4,NULL,NULL),
+(1096,'Sri Kailash Diesel (Opc) Pvt. Ltd.-Cuttack','Sri Kailash Diesel (Opc) Pvt. Ltd.-Cuttack','GJDIST0088','Distributor','Active','2022-12-10','','customers/OUycXQKJn79k5eYW7KRPSIYnipcRHj19wnbyZTMw.jpg','Prabhat Kumar','Proprietor','919937172317',NULL,'',NULL,'nimpur NH 16 jagatpur cuttuck, jagatpur, jagatpur, Cuttack, Cuttack, Orissa, India, 754021','Cuttack','Cuttack','Orissa','India','754021','nimpur NH 16 jagatpur cuttuck, jagatpur, jagatpur, Cuttack, Cuttack, Orissa, India, 754021','Cuttack','Cuttack','Orissa','India','754021','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,4,NULL,NULL);
+INSERT INTO `master_distributors` VALUES
 (1097,'Agarwal Automobiles-Mayurbhanj','Agarwal Automobiles-Mayurbhanj','GJDIST0089','Distributor','Active','2022-12-13','','customers/SKJCBQ9SfNmQC5RXRphCENDoupRNLSlb9JoiosLN.jpg','Ji. Vishal','Proprietor','919437218394',NULL,'',NULL,'rairangpur, Rairangpur, Rairangpur, Mayurbhanj, Mayurbhanj, Orissa, India, 757043','Mayurbhanj','Mayurbhanj','Orissa','India','757043','rairangpur, Rairangpur, Rairangpur, Mayurbhanj, Mayurbhanj, Orissa, India, 757043','Mayurbhanj','Mayurbhanj','Orissa','India','757043','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,4,NULL,NULL),
 (1098,'East West Service Centre-Barobisha','East West Service Centre-Barobisha','GJDIST0090','Distributor','Active','2022-12-14','','customers/0Vq1fc1B26lOqJK5hqFWf7dFFfA6oXT1zQAJjJVi.jpg','Prasenjit Das','Proprietor','919883346803',NULL,'',NULL,'NH 27 Telipara near Godbari Toll plaza  Barobisha, Barobisha, Barobisha, Barobisha, Alipurduar, West Bengal, India, 736207','Barobisha','Alipurduar','West Bengal','India','736207','NH 27 Telipara near Godbari Toll plaza  Barobisha, Barobisha, Barobisha, Barobisha, Alipurduar, West Bengal, India, 736207','Barobisha','Alipurduar','West Bengal','India','736207','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,43,NULL,NULL),
 (1099,'Balaji Trading Co-Siliguri','Balaji Trading Co-Siliguri','GJDIST0091','Distributor','Active','2022-12-19','','customers/2n9E3deLzsN8k77NNXIk4kGJz1co3OuUyvCc8b0h.jpg','Mahesh Agarwal','Proprietor','919832015945',NULL,'',NULL,'Ashram para Siliguri, Siliguri, Siliguri, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','Ashram para Siliguri, Siliguri, Siliguri, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,43,NULL,NULL),
@@ -1676,7 +1694,8 @@ INSERT INTO `master_distributors` (`id`, `legal_name`, `trade_name`, `distributo
 (1137,'Mahindra Motors-Chomu','Mahindra Motors-Chomu','GJDIST0129','Distributor','Active','2023-05-23','','customers/7nGA1nZJAImLVUdO89MwYZBLLil2GKD0HUPs5O4a.jpg','Karan Ji','Proprietor','919001194995',NULL,'',NULL,'rings road chomu, Jaipur, Jaipur, Chomu, Jaipur, Rajasthan, India, 303702','Chomu','Jaipur','Rajasthan','India','303702','rings road chomu, Jaipur, Jaipur, Chomu, Jaipur, Rajasthan, India, 303702','Chomu','Jaipur','Rajasthan','India','303702','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,51,NULL,NULL),
 (1138,'SystemZ','SystemZ','GJDIST0130','Distributor','Active','2023-05-31','','customers/h6suLIS5WpHsKk4IvmI7cXUVjWBsZE2gdDiTgHhv.jpg','Partha Chakraborty','Proprietor','919832323698',NULL,'',NULL,'Subhash pally Siliguri, North Bengal, North Bengal, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','Subhash pally Siliguri, North Bengal, North Bengal, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,92,NULL,NULL),
 (1139,'Avadhesh Agency Rajkot-Rajkot','Avadhesh Agency Rajkot-Rajkot','GJDIST0131','Distributor','Active','2023-06-05','','customers/ZydnMcR1Z5mpvZB6GCNKHwuWsZGMPqF29AUlbSgm.jpg','Ji. Bharatbhai','Proprietor','9824242962',NULL,'',NULL,'13- Vijay Plot Gondal Road, Rajkot, Rajkot, Rajkot, Gujarat, India, 360004','Rajkot','Rajkot','Gujarat','India','360004','13- Vijay Plot Gondal Road, Rajkot, Rajkot, Rajkot, Gujarat, India, 360004','Rajkot','Rajkot','Gujarat','India','360004','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,52,NULL,NULL),
-(1140,'Mahaver Auto Agencies Pvt Ltd-Siliguri','Mahaver Auto Agencies Pvt Ltd-Siliguri','GJDIST0132','Distributor','Active','2023-06-27','','customers/Ze6NJZxU1MjombtAbH5c6y9maDAYUsjPs9YE3QcT.jpg','Rishabh Doshi','Proprietor','919641342128',NULL,'',NULL,'Gem House Building shop no 1 near pc mittal, Siliguri, Siliguri, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','Gem House Building shop no 1 near pc mittal, Siliguri, Siliguri, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,43,NULL,NULL),
+(1140,'Mahaver Auto Agencies Pvt Ltd-Siliguri','Mahaver Auto Agencies Pvt Ltd-Siliguri','GJDIST0132','Distributor','Active','2023-06-27','','customers/Ze6NJZxU1MjombtAbH5c6y9maDAYUsjPs9YE3QcT.jpg','Rishabh Doshi','Proprietor','919641342128',NULL,'',NULL,'Gem House Building shop no 1 near pc mittal, Siliguri, Siliguri, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','Gem House Building shop no 1 near pc mittal, Siliguri, Siliguri, Siliguri, Darjeeling, West Bengal, India, 734001','Siliguri','Darjeeling','West Bengal','India','734001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,43,NULL,NULL);
+INSERT INTO `master_distributors` VALUES
 (1141,'Ajai Jaiswal Centre-Saidpur','Ajai Jaiswal Centre-Saidpur','GJDIST0134','Distributor','Active','2023-11-15','','customers/bxepn2ccqzJDH0IfLw1KA5GSmMBCcle30it9h5Cp.jpg','Ajai Jaiswal','Proprietor','919415385504',NULL,'',NULL,'pokhra saidpur, saidpur, saidpur, Saidpur, Ghazipur, Uttar Pradesh, India, 233304','Saidpur','Ghazipur','Uttar Pradesh','India','233304','pokhra saidpur, saidpur, saidpur, Saidpur, Ghazipur, Uttar Pradesh, India, 233304','Saidpur','Ghazipur','Uttar Pradesh','India','233304','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,12,NULL,NULL),
 (1142,'Dilip Mech Garage-Begusarai','Dilip Mech Garage-Begusarai','GJDIST0135','Distributor','Active','2023-12-05','','customers/U0isHl1l6P4pePz4f5Qngw1ELbjlP8gnIYw2XwNU.jpg','Dilip Mech','Proprietor','919430417494',NULL,'',NULL,'Opp GyanBharti School, Begusarai, NH31,Opp GyanBharti School, Begusarai, NH31,Opp GyanBharti School, Begusarai, Begusarai, Begusarai, Bihar, India, 851101','Begusarai','Begusarai','Bihar','India','851101','Opp GyanBharti School, Begusarai, NH31,Opp GyanBharti School, Begusarai, NH31,Opp GyanBharti School, Begusarai, Begusarai, Begusarai, Bihar, India, 851101','Begusarai','Begusarai','Bihar','India','851101','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,21,NULL,NULL),
 (1143,'Baba Automobile-Suri   I','Baba Automobile-Suri   I','GJDIST0136','Distributor','Active','2023-12-26','','customers/BTSMGTsVc8hFEqa82Ac3mOQpVNRoCiPTEUdFf9Rj.jpg','Arun Bag','Proprietor','919732032052',NULL,'',NULL,'Main Road, Suri, Suri, Suri   I, Birbhum, West Bengal, India, 731101','Suri   I','Birbhum','West Bengal','India','731101','Main Road, Suri, Suri, Suri   I, Birbhum, West Bengal, India, 731101','Suri   I','Birbhum','West Bengal','India','731101','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,58,NULL,NULL),
@@ -1720,7 +1739,8 @@ INSERT INTO `master_distributors` (`id`, `legal_name`, `trade_name`, `distributo
 (1181,'New Bharat Motors','New Bharat Motors','GJDIST0174','Distributor','Active','2025-07-05','','customers/sHoTcxX7WXBAUVUqzjOfeGQrKeqrEyqqenQUD6aY.jpg','Mr.Manish Ji','Proprietor','919818298236',NULL,'',NULL,'Panchlok, panchlok loni, panchlok loni, Panchlok Loni, Ghaziabad, Uttar Pradesh, India, 201102','Panchlok Loni','Ghaziabad','Uttar Pradesh','India','201102','Panchlok, panchlok loni, panchlok loni, Panchlok Loni, Ghaziabad, Uttar Pradesh, India, 201102','Panchlok Loni','Ghaziabad','Uttar Pradesh','India','201102','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,9,NULL,NULL),
 (1182,'Allied Traders Rawatbhata 1','Allied Traders Rawatbhata 1','GJDIST0175','Distributor','Active','2025-07-16','','customers/GALgy4eDjdMr0NUtW6YO8XFhl765hBKD0wJx6qEH.jpg','K.D. Dewangan','Proprietor','919827133342',NULL,'',NULL,'Rawatbhata banjari mandir Bhanpuri, Transport Nagar Rawatbhata, Transport Nagar Rawatbhata, Raipur CG, Raipur, Chhattisgarh, India, 492001','Raipur CG','Raipur','Chhattisgarh','India','492001','Rawatbhata banjari mandir Bhanpuri, Transport Nagar Rawatbhata, Transport Nagar Rawatbhata, Raipur CG, Raipur, Chhattisgarh, India, 492001','Raipur CG','Raipur','Chhattisgarh','India','492001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,29,NULL,NULL),
 (1183,'M/s Speed A way','M/s Speed A way','GJDIST0176','Distributor','Active','2025-07-23','','customers/6pxu4SoEkmseXD8yXbxGAJzIN3fhAjiEmyInAqFN.jpg','Mr.Ajay Tiwari','Proprietor','919801070502',NULL,'',NULL,'Pahari,Patna, Pahari,Patna, Pahari,Patna, Sampatchak, Patna, Bihar, India, 800007','Sampatchak','Patna','Bihar','India','800007','Pahari,Patna, Pahari,Patna, Pahari,Patna, Sampatchak, Patna, Bihar, India, 800007','Sampatchak','Patna','Bihar','India','800007','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,21,NULL,NULL),
-(1184,'Vivek enterprises','Vivek enterprises','GJDIST0177','Distributor','Active','2025-08-06','','customers/84zQ5FMuH1pkmU6eSfnuZd6zNuE8yRDFOsnWbmDk.jpg','Suresh Panday','Proprietor','916988100962',NULL,'',NULL,'nadesar, nadesar, nadesar, Varanasi, Varanasi, Uttar Pradesh, India, 221001','Varanasi','Varanasi','Uttar Pradesh','India','221001','nadesar, nadesar, nadesar, Varanasi, Varanasi, Uttar Pradesh, India, 221001','Varanasi','Varanasi','Uttar Pradesh','India','221001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,57,NULL,NULL),
+(1184,'Vivek enterprises','Vivek enterprises','GJDIST0177','Distributor','Active','2025-08-06','','customers/84zQ5FMuH1pkmU6eSfnuZd6zNuE8yRDFOsnWbmDk.jpg','Suresh Panday','Proprietor','916988100962',NULL,'',NULL,'nadesar, nadesar, nadesar, Varanasi, Varanasi, Uttar Pradesh, India, 221001','Varanasi','Varanasi','Uttar Pradesh','India','221001','nadesar, nadesar, nadesar, Varanasi, Varanasi, Uttar Pradesh, India, 221001','Varanasi','Varanasi','Uttar Pradesh','India','221001','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,57,NULL,NULL);
+INSERT INTO `master_distributors` VALUES
 (1185,'Rakib garage','Rakib garage','GJDIST0178','Distributor','Active','2025-08-06','','customers/SFOYSX4pjYCEBqVQcx78nxrqO5fcHRt2xh0qYDyf.jpg','Rakib Khan','Proprietor','919732551263',NULL,'',NULL,'NH 16, kharagpur, kharagpur, Kharagpur   I, Paschim Mednipur, West Bengal, India, 721301','Kharagpur   I','Paschim Mednipur','West Bengal','India','721301','NH 16, kharagpur, kharagpur, Kharagpur   I, Paschim Mednipur, West Bengal, India, 721301','Kharagpur   I','Paschim Mednipur','West Bengal','India','721301','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,58,NULL,NULL),
 (1186,'The British Moto Car Co.(1934) Pvt. Ltd.','The British Moto Car Co.(1934) Pvt. Ltd.','GJDIST0179','Distributor','Active','2025-08-07','','customers/YPYvsUyA8sidyS3A1uF9Ung5S9deaq39iSzHpfZR.jpg','Mr. H.C.Wadhwa','Proprietor','919255586783',NULL,'',NULL,'Opposite Income Tax Office, Delhi roda, Rohtak, Mansarowar Park, Mansarowar Park, Rohtak, Rohtak, Haryana, India, 124001','Rohtak','Rohtak','Haryana','India','124001','Opposite Income Tax Office, Delhi roda, Rohtak, Mansarowar Park, Mansarowar Park, Rohtak, Rohtak, Haryana, India, 124001','Rohtak','Rohtak','Haryana','India','124001','','',NULL,'',NULL,'06AAAC1215D1ZK','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,10,NULL,NULL),
 (1187,'M/S Jain Enterprises','M/S Jain Enterprises','GJDIST0180','Distributor','Active','2025-08-14','','customers/eCeiqDICLR6UdKKamViphhfwOSHkT32kQKVWR6al.jpg','Amit Jain','Proprietor','919982999097',NULL,'',NULL,'Vishwakarma nagar, motor Market , Kota, Kota, Kota, Kota, Kota, Rajasthan, India, 324005','Kota','Kota','Rajasthan','India','324005','Vishwakarma nagar, motor Market , Kota, Kota, Kota, Kota, Kota, Rajasthan, India, 324005','Kota','Kota','Rajasthan','India','324005','','',NULL,'',NULL,'','','',NULL,'','','','',NULL,0.00,0,NULL,NULL,NULL,'',0.00,'',NULL,NULL,NULL,0,'','','','','','','','',0.00,'','','','','','2026-04-22 15:26:22','2026-04-22 15:27:16',NULL,1,51,NULL,NULL),
@@ -1776,7 +1796,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `districts` WRITE;
 /*!40000 ALTER TABLE `districts` DISABLE KEYS */;
-INSERT INTO `districts` (`id`, `active`, `district_name`, `state_id`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','South Andaman',1,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
+INSERT INTO `districts` VALUES
+(1,'Y','South Andaman',1,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (2,'Y','Anantapur',2,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (3,'Y','Chittoor',2,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (4,'Y','East Godavari',2,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
@@ -2167,7 +2188,8 @@ INSERT INTO `districts` (`id`, `active`, `district_name`, `state_id`, `created_b
 (389,'Y','Imphal West',22,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (390,'Y','East Garo Hills',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (391,'Y','East Jaintia Hills',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
-(392,'Y','East Khasi Hills',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
+(392,'Y','East Khasi Hills',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02');
+INSERT INTO `districts` VALUES
 (393,'Y','North Garo Hills',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (394,'Y','Ri-Bhoi',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
 (395,'Y','South Garo Hills',23,NULL,NULL,NULL,'2020-09-02 12:47:02','2020-09-02 12:47:02'),
@@ -2488,7 +2510,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `product_details` WRITE;
 /*!40000 ALTER TABLE `product_details` DISABLE KEYS */;
-INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_description`, `product_id`, `detail_image`, `mrp`, `price`, `discount`, `product_discount`, `after_discount_value`, `max_discount`, `selling_price`, `gst`, `isprimary`, `stock_qty`, `hsn_code`, `ean_code`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','IC & MN Assy. Escorts 355/335','',1024,'',1.00,1.00,0.00,0.00,1.00,0.00,1.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:45','2025-03-27 14:28:45'),
+INSERT INTO `product_details` VALUES
+(1,'Y','IC & MN Assy. Escorts 355/335','',1024,'',1.00,1.00,0.00,0.00,1.00,0.00,1.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:45','2025-03-27 14:28:45'),
 (2,'Y','IC & MN Assy. MF 1035','',1025,'',1.00,1.00,0.00,0.00,1.00,0.00,1.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:45','2025-03-27 14:28:45'),
 (3,'Y','IN & MN Assy. MF 135','',1026,'',1.00,1.00,0.00,0.00,1.00,0.00,1.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:45','2025-03-27 14:28:45'),
 (4,'Y','IN & MN Assy. HMT 2011/3011','',1027,'',1.00,1.00,0.00,0.00,1.00,0.00,1.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:45','2025-03-27 14:28:45'),
@@ -2696,7 +2719,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (206,'Y','LEY INPUT SHAFT 9S','',973,'',7790.00,7790.00,0.00,0.00,7790.00,0.00,7790.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
 (207,'Y','LEY GB9S CLUTCH BODY H/L','',974,'',7606.00,7606.00,0.00,0.00,7606.00,0.00,7606.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
 (208,'Y','JEEP 2nd SPEED GEAR','',975,'',1208.00,1208.00,0.00,0.00,1208.00,0.00,1208.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
-(209,'Y','JEEP MAIN DRIVE GEAR 18t','',976,'',1941.00,1941.00,0.00,0.00,1941.00,0.00,1941.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
+(209,'Y','JEEP MAIN DRIVE GEAR 18t','',976,'',1941.00,1941.00,0.00,0.00,1941.00,0.00,1941.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52');
+INSERT INTO `product_details` VALUES
 (210,'Y','JEEP MAIN SHAFT GEAR 10sp','',977,'',1361.00,1361.00,0.00,0.00,1361.00,0.00,1361.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
 (211,'Y','JEEP COUNTER SHAFT GEAR','',978,'',3018.00,3018.00,0.00,0.00,3018.00,0.00,3018.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
 (212,'Y','JEEP INTERMEDIATE GEAR','',979,'',3131.00,3131.00,0.00,0.00,3131.00,0.00,3131.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
@@ -2900,7 +2924,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (410,'Y','TATA GBS-600','',60,'',6233.00,6233.00,0.00,0.00,6233.00,0.00,6233.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51'),
 (411,'Y','Leyland LEYLAND ZF-5S','',316,'',2379.00,2379.00,0.00,0.00,2379.00,0.00,2379.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
 (412,'Y','LEYLAND / M&M/ EICHER CLUTCH PLATE','',572,'',5598.00,5598.00,0.00,0.00,5598.00,0.00,5598.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
-(413,'Y','TATA GBS-600','',61,'',5358.00,5358.00,0.00,0.00,5358.00,0.00,5358.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51'),
+(413,'Y','TATA GBS-600','',61,'',5358.00,5358.00,0.00,0.00,5358.00,0.00,5358.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51');
+INSERT INTO `product_details` VALUES
 (414,'Y','Leyland LEYLAND ZF-5S','',317,'',3909.00,3909.00,0.00,0.00,3909.00,0.00,3909.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52'),
 (415,'Y',' PRESSURE PLATE ASSLY','',573,'',3090.00,3090.00,0.00,0.00,3090.00,0.00,3090.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
 (416,'Y','TATA GBS-600','',62,'',5496.00,5496.00,0.00,0.00,5496.00,0.00,5496.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51'),
@@ -3098,7 +3123,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (608,'Y','TATA GBS-18 (407)','',234,'',1749.00,1749.00,0.00,0.00,1749.00,0.00,1749.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
 (609,'Y','TATA GBS-18 (407)','',235,'',1259.00,1259.00,0.00,0.00,1259.00,0.00,1259.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
 (610,'Y','TATA GBS-18 (407)','',236,'',3913.00,3913.00,0.00,0.00,3913.00,0.00,3913.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
-(611,'Y','TATA GBS-18 (407)','',237,'',1897.00,1897.00,0.00,0.00,1897.00,0.00,1897.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
+(611,'Y','TATA GBS-18 (407)','',237,'',1897.00,1897.00,0.00,0.00,1897.00,0.00,1897.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50');
+INSERT INTO `product_details` VALUES
 (612,'Y','TATA GBS-18 (407)','',238,'',1523.00,1523.00,0.00,0.00,1523.00,0.00,1523.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
 (613,'Y','TATA GBS-18 (407)','',239,'',3568.00,3568.00,0.00,0.00,3568.00,0.00,3568.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
 (614,'Y','TATA GBS-18 (407)','',240,'',4019.00,4019.00,0.00,0.00,4019.00,0.00,4019.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50'),
@@ -3295,7 +3321,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (805,'Y','TATA GBS-40','',131,'',2689.00,2689.00,0.00,0.00,2689.00,0.00,2689.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51'),
 (806,'Y','TATA FLYWHEEL RINGS','',387,'',1387.00,1387.00,0.00,0.00,1387.00,0.00,1387.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59'),
 (807,'Y','TATA TS-2 BRAKE LININGS (ASBESTOS)','',643,'',2746.00,2746.00,0.00,0.00,2746.00,0.00,2746.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58'),
-(808,'Y',' SPIDER KIT ASSLY - M&M','',899,'',3270.00,3270.00,0.00,0.00,3270.00,0.00,3270.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43'),
+(808,'Y',' SPIDER KIT ASSLY - M&M','',899,'',3270.00,3270.00,0.00,0.00,3270.00,0.00,3270.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43');
+INSERT INTO `product_details` VALUES
 (809,'Y','TATA GBS-40','',132,'',3937.00,3937.00,0.00,0.00,3937.00,0.00,3937.00,0.00,1,0,NULL,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51'),
 (810,'Y','LEYLAND /M&M / EICHER / SWARAJ MAZDA FLYWHEEL RINGS','',388,'',1505.00,1505.00,0.00,0.00,1505.00,0.00,1505.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59'),
 (811,'Y','TATA TS-2 BRAKE LININGS (ASBESTOS)','',644,'',3416.00,3416.00,0.00,0.00,3416.00,0.00,3416.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58'),
@@ -3486,7 +3513,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (996,'Y','LEYLAND 5S & 6S GEAR BOX STEEL RINGS (CARBON COATED)','',486,'',1543.00,1543.00,0.00,0.00,1543.00,0.00,1543.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
 (997,'Y',' FLY WHEEL RING ASSLY','',742,'',5921.00,5921.00,0.00,0.00,5921.00,0.00,5921.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59'),
 (998,'Y','LEYLAND 5S & 6S GEAR BOX STEEL RINGS (CARBON COATED)','',487,'',1920.00,1920.00,0.00,0.00,1920.00,0.00,1920.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
-(999,'Y',' Syn. Ring','',743,'',546.00,546.00,0.00,0.00,546.00,0.00,546.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
+(999,'Y',' Syn. Ring','',743,'',546.00,546.00,0.00,0.00,546.00,0.00,546.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34');
+INSERT INTO `product_details` VALUES
 (1000,'Y','LEYLAND 5S & 6S GEAR BOX STEEL RINGS (CARBON COATED)','',488,'',2121.00,2121.00,0.00,0.00,2121.00,0.00,2121.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
 (1001,'Y',' Syn. Ring','',744,'',485.00,485.00,0.00,0.00,485.00,0.00,485.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
 (1002,'Y','TATA GBS 750 STEEL RINGS (CARBON COATED/LINING)','',489,'',2171.00,2171.00,0.00,0.00,2171.00,0.00,2171.00,0.00,1,0,NULL,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34'),
@@ -3674,7 +3702,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (1185,'Y','Complete Assly Leyland Taurus  LEY.TAURUS','',1186,'',2494.00,2494.00,0.00,0.00,2494.00,0.00,2494.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
 (1186,'Y','Cross Holder 8 Hole-41.28mm Spicer  SPICER','',1187,'',1217.00,1217.00,0.00,0.00,1217.00,0.00,1217.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
 (1187,'Y','Half Yoke 4','',1188,'',1199.00,1199.00,0.00,0.00,1199.00,0.00,1199.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
-(1188,'Y','Front Teeth (Nut) 4','',1189,'',1208.00,1208.00,0.00,0.00,1208.00,0.00,1208.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
+(1188,'Y','Front Teeth (Nut) 4','',1189,'',1208.00,1208.00,0.00,0.00,1208.00,0.00,1208.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42');
+INSERT INTO `product_details` VALUES
 (1189,'Y','Full Yoke 41.28mm(30 Spl) spicer  SPICER','',1190,'',1942.00,1942.00,0.00,0.00,1942.00,0.00,1942.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
 (1190,'Y','Rear Teeth 4','',1191,'',1241.00,1241.00,0.00,0.00,1241.00,0.00,1241.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
 (1191,'Y','R/Teeth 4','',1192,'',1241.00,1241.00,0.00,0.00,1241.00,0.00,1241.00,0.00,1,0,NULL,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42'),
@@ -3854,7 +3883,8 @@ INSERT INTO `product_details` (`id`, `active`, `detail_title`, `detail_descripti
 (1365,'Y','SYN Assly 1st&2nd sleeve (48 Int. Spline)','SYN Assly 1st&2nd sleeve (48 Int. Spline)',1366,'',1304.00,1304.00,0.00,0.00,1304.00,0.00,1304.00,0.00,1,0,NULL,NULL,NULL,'2025-12-08 19:36:13','2025-12-08 19:36:13'),
 (1366,'Y','Syn. Assly 1&2nd Hub(48V/36A Stub th&35 Inv.Spl.','Syn. Assly 1&2nd Hub(48V/36A Stub th&35 Inv.Spl.',1367,'',1978.00,1978.00,0.00,0.00,1978.00,0.00,1978.00,0.00,1,0,NULL,NULL,NULL,'2025-12-08 19:36:13','2025-12-08 19:36:13'),
 (1367,'Y','SX06 TS1 AF TATA 1510 STD','',1368,'',3287.00,3287.00,0.00,0.00,3287.00,0.00,3287.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00'),
-(1368,'Y','SX06 TS1 AF TATA 1510 1 O/S','',1369,'',3418.00,3418.00,0.00,0.00,3418.00,0.00,3418.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00'),
+(1368,'Y','SX06 TS1 AF TATA 1510 1 O/S','',1369,'',3418.00,3418.00,0.00,0.00,3418.00,0.00,3418.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00');
+INSERT INTO `product_details` VALUES
 (1369,'Y','SX06 TS1 AF TATA 1510 2 O/S','',1370,'',3180.00,3180.00,0.00,0.00,3180.00,0.00,3180.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00'),
 (1370,'Y','C/SUB SHAFT REAR 12 HL,25 Inv.Spl.&20 Int.Inv.Spl','C/SUB SHAFT REAR 12 HL,25 Inv.Spl.&20 Int.Inv.Spl',1371,'',1410.00,1410.00,0.00,0.00,1410.00,0.00,1410.00,0.00,1,0,NULL,NULL,NULL,'2025-12-08 19:36:13','2025-12-08 19:36:13'),
 (1371,'Y','GRM05 TS2 AF TATA 1510 1 O/S','',1372,'',2907.00,2907.00,0.00,0.00,2907.00,0.00,2907.00,0.00,1,0,NULL,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00'),
@@ -4039,7 +4069,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `products` WRITE;
 /*!40000 ALTER TABLE `products` DISABLE KEYS */;
-INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name`, `description`, `subcategory_id`, `category_id`, `brand_id`, `product_image`, `unit_id`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`, `specification`, `part_no`, `product_no`, `model_no`) VALUES (2,'Y',1,'TATA GBS-1150','TATA GBS-1150','TATA GBS-1150',59,3,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50','33t+45 int spl','2715-2620-4608','89K','NA'),
+INSERT INTO `products` VALUES
+(2,'Y',1,'TATA GBS-1150','TATA GBS-1150','TATA GBS-1150',59,3,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50','33t+45 int spl','2715-2620-4608','89K','NA'),
 (3,'Y',2,'TATA GBS-1150','TATA GBS-1150','TATA GBS-1150',59,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50','51t+36int','2715-2625-4601','1321K','NA'),
 (4,'Y',3,'TATA GBS-1150','TATA GBS-1150','TATA GBS-1150',59,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50','51t+48 int spl','2715-2620-4604','1322K','NA'),
 (5,'Y',4,'TATA GBS-1150','TATA GBS-1150','TATA GBS-1150',59,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:50','2025-09-22 13:39:50','51t','2715-2620-4606','1332K','NA'),
@@ -4193,7 +4224,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (153,'Y',152,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','45t','340-262-0134','846E','NA'),
 (154,'Y',153,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','20t','322-260-0725','88E','NA'),
 (155,'Y',154,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','39t','322-262-0435','886E','NA'),
-(156,'Y',155,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','39t','2505-3015-5403','89E','NA'),
+(156,'Y',155,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','39t','2505-3015-5403','89E','NA');
+INSERT INTO `products` VALUES
 (157,'Y',156,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','23t','2505-2630-5415','953E','NA'),
 (158,'Y',157,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','17t','2505-2630-5412','954E','NA'),
 (159,'Y',158,'TATA GBS-40','TATA GBS-40','TATA GBS-40',64,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:51','2025-09-22 13:39:51','45 spl','321-262-0723','995E','NA'),
@@ -4339,7 +4371,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (299,'Y',298,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','22t','F-1651411/F-1607111','1313','NA'),
 (300,'Y',299,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','51t','F-1650111','1314','NA'),
 (301,'Y',300,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','39t+28s','F-1652111/F-1610611','1315','NA'),
-(302,'Y',301,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','43t','F-1651511','1316','NA'),
+(302,'Y',301,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','43t','F-1651511','1316','NA');
+INSERT INTO `products` VALUES
 (303,'Y',302,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','35t+20t int.','F-1650511/F-1607711','1317','NA'),
 (304,'Y',303,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','11s+16t','F-3343611/F-3343711','1318','NA'),
 (305,'Y',304,'Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S','Leyland LEYLAND ZF-5S',71,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','21t+28t+36t+31t+28s','F-3306311/F-3309611','1319','NA'),
@@ -4470,7 +4503,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (430,'Y',429,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','146 T & 12 H -6SENSOR','2525 0311 0132','2244','NA'),
 (431,'Y',430,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','138 T & 12 H','T065 6000 0053','2245','NA'),
 (432,'Y',431,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','138 T & 12 H','N/A','2246','NA'),
-(433,'Y',432,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','138 T & 12 H','N/A','2247','NA'),
+(433,'Y',432,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','138 T & 12 H','N/A','2247','NA');
+INSERT INTO `products` VALUES
 (434,'Y',433,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','138 T & 12 H COLLER TYPE','2786 0399 9801','2248','NA'),
 (435,'Y',434,'TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY','TATA /LEYLAND /AMW FLY WHEEL RING ASSLY',76,2,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-10-16 18:02:58','2025-10-16 18:02:58','125 T - 6SENSOR','2527 0311 0135','2249','NA'),
 (436,'Y',435,' SYNCHRONIZING BRASS RINGS',' SYNCHRONIZING BRASS RINGS',' SYNCHRONIZING BRASS RINGS',77,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:33','2025-11-19 17:13:33','N/A','N/A','5004','NA'),
@@ -4592,7 +4626,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (552,'Y',551,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','9.5\" (240MM ) M.FACING','2651 2520 0132','2409','NA'),
 (553,'Y',552,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','9.5\" (240MM ) M.FACING','2651 2520 0136','2410','NA'),
 (554,'Y',553,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','9\" (228MM) N.A.FACING','NPN','2411','NA'),
-(555,'Y',554,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','12\"(310MM ) N.A.FACING','2763 2520 0119','2418','NA'),
+(555,'Y',554,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','12\"(310MM ) N.A.FACING','2763 2520 0119','2418','NA');
+INSERT INTO `products` VALUES
 (556,'Y',555,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','15\" (380MM ) N.A FACING','2724 2520 0134','2424','NA'),
 (557,'Y',556,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','15\" (380MM ) N.A FACING','2724 2520 0134','2424','NA'),
 (558,'Y',557,'TATA CLUTCH PLATE','TATA CLUTCH PLATE','TATA CLUTCH PLATE',82,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-11-19 17:13:34','2025-11-19 17:13:34','15\"(380MM)MIBA BUTTON.FACING','292 02 0006','2424/1','NA'),
@@ -4717,7 +4752,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (677,'Y',676,'TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','STD','ECO Power  8  R','2656','NA'),
 (678,'Y',677,'TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','1/O','ECO Power  8  R','2657','NA'),
 (679,'Y',678,'TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','2/O','ECO Power  8  R','2658','NA'),
-(680,'Y',679,'TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','STD','HD-OPTIMA  8  R','2659','NA'),
+(680,'Y',679,'TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','STD','HD-OPTIMA  8  R','2659','NA');
+INSERT INTO `products` VALUES
 (681,'Y',680,'TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)','TATA TS-2 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','1/O','HD-OPTIMA  8  R','2660','NA'),
 (682,'Y',681,'Engaging Hub 1&2nd(38 Inv.Spline&51V/42A Stub th)','Engaging Hub 1&2nd(38 Inv.Spline&51V/42A Stub th)','Engaging Hub 1&2nd(38 Inv.Spline&51V/42A Stub th)',126,3,3,'',1,3,NULL,NULL,'2025-12-08 19:36:13','2025-12-08 19:36:13','Engaging Hub 1&2nd(38 Inv.Spline&51V/42A Stub th)','2691-2620-4660','682/4R','TATA-750'),
 (683,'Y',682,'TATA 709 BRAKE LININGS (ASBESTOS FREE)','TATA 709 BRAKE LININGS (ASBESTOS FREE)','TATA 709 BRAKE LININGS (ASBESTOS FREE)',89,2,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-10-16 18:02:59','2025-10-16 18:02:59','STD','ECO Power  4  F & R','2662','NA'),
@@ -4853,7 +4889,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (813,'Y',812,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','7X43','2732-3530-0203','GGC81','NA'),
 (814,'Y',813,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','7X41','2732-3530-0131','GGC82','NA'),
 (815,'Y',814,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','6X41','2732-3530-0130','GGC83','NA'),
-(816,'Y',815,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','6X41','2725-3530-0102','GGC97T','NA'),
+(816,'Y',815,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','6X41','2725-3530-0102','GGC97T','NA');
+INSERT INTO `products` VALUES
 (817,'Y',816,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','6X41','2725-3530-0103','GGC99T','NA'),
 (818,'Y',817,'CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV','CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV','CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','8X37','2651-3530-0110','GGC10','NA'),
 (819,'Y',818,' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',' CROWN WHEEL & PINION SETS TATA HCV/ MAV/ LCV',97,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:44','2025-03-27 14:28:44','8X41','2651-3530-0106','GGC12','NA'),
@@ -4978,7 +5015,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (938,'Y',937,'CWP SET FOR EICHER','CWP SET FOR EICHER','CWP SET FOR EICHER',116,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','7X46','IA-201963','GGC68','NA'),
 (939,'Y',938,'TATA PINION 1510','TATA PINION 1510','TATA PINION 1510',117,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','7X37','NPN','GGT77','NA'),
 (940,'Y',939,' LEYLAND PINION                          ',' LEYLAND PINION                          ',' LEYLAND PINION                          ',118,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','6X35','NPN','GGT23','NA'),
-(941,'Y',940,' SWARAJ MAZDA PINION',' SWARAJ MAZDA PINION',' SWARAJ MAZDA PINION',119,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','7X46','NPN','GGT56M','NA'),
+(941,'Y',940,' SWARAJ MAZDA PINION',' SWARAJ MAZDA PINION',' SWARAJ MAZDA PINION',119,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','7X46','NPN','GGT56M','NA');
+INSERT INTO `products` VALUES
 (942,'Y',941,' TATA 2515EX SPIDER CROSS (MOD)',' TATA 2515EX SPIDER CROSS (MOD)',' TATA 2515EX SPIDER CROSS (MOD)',120,1,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','.','2732-3530-5113','GGS84M','NA'),
 (943,'Y',942,'M.F. TRACTOR CROWN WHEEL & PINION  SET','M.F. TRACTOR CROWN WHEEL & PINION  SET','M.F. TRACTOR CROWN WHEEL & PINION  SET',121,1,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','6X37','(1683757M-91)/182-089- M2/182-088-M2','GGC60','NA'),
 (944,'Y',943,'M.F. TRACTOR DI CROWN WHEEL & PINION SET ( DI ) (Long Pinion)','M.F. TRACTOR DI CROWN WHEEL & PINION SET ( DI ) (Long Pinion)','M.F. TRACTOR DI CROWN WHEEL & PINION SET ( DI ) (Long Pinion)',121,1,3,'products/category95620220923072815.png',1,3,3,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','6X37','1683757M91','GGC61','NA'),
@@ -5112,7 +5150,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (1073,'Y',1,'1851G-INPUT SHAFT','1851G-INPUT SHAFT','1851G-INPUT SHAFT',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','1851G','NA'),
 (1074,'Y',1,'3225 - PLANET GEAR','3225 - PLANET GEAR','3225 - PLANET GEAR',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','3225','NA'),
 (1075,'Y',1,'431-DODGE 3rd SPEED GEAR 32T','431-DODGE 3rd SPEED GEAR 32T','431-DODGE 3rd SPEED GEAR 32T',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','431','NA'),
-(1076,'Y',1,'Eaton  SYNCHRO FLANGE','Eaton  SYNCHRO FLANGE','Eaton  SYNCHRO FLANGE',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','3316','NA'),
+(1076,'Y',1,'Eaton  SYNCHRO FLANGE','Eaton  SYNCHRO FLANGE','Eaton  SYNCHRO FLANGE',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','3316','NA');
+INSERT INTO `products` VALUES
 (1077,'Y',1,'Eaton SLIDING SLEEVE','Eaton SLIDING SLEEVE','Eaton SLIDING SLEEVE',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','3311','NA'),
 (1078,'Y',1,'Eaton SLIDING SLEEVE','Eaton SLIDING SLEEVE','Eaton SLIDING SLEEVE',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','3315','NA'),
 (1079,'Y',1,'Eaton SYNCHRO CONE','Eaton SYNCHRO CONE','Eaton SYNCHRO CONE',133,3,3,'products/category95620220923072815.png',1,3,NULL,NULL,'2025-09-22 13:39:52','2025-09-22 13:39:52','NA','NA','3314','NA'),
@@ -5238,7 +5277,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (1199,'Y',1,'Rear Teeth Inter Axle Shaft (16T)  SPICER','Rear Teeth Inter Axle Shaft (16T)  SPICER','Rear Teeth Inter Axle Shaft (16T)  SPICER',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:41','2025-03-27 14:28:41','--','NPN','2192','NA'),
 (1200,'Y',1,'Rear Teeth Inter Axle Shaft 3.5','Rear Teeth Inter Axle Shaft 3.5','Rear Teeth Inter Axle Shaft 3.5',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:41','2025-03-27 14:28:41','--','NPN','2193','NA'),
 (1201,'Y',1,'Half Yoke Long Tusker 3.5','Half Yoke Long Tusker 3.5','Half Yoke Long Tusker 3.5',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:41','2025-03-27 14:28:41','--','NPN','2194','NA'),
-(1202,'Y',1,'St.Cross Assly Tata 1210/S  TATA 1210S','St.Cross Assly Tata 1210/S  TATA 1210S','St.Cross Assly Tata 1210/S  TATA 1210S',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43','--','321 460 0157','2201','NA'),
+(1202,'Y',1,'St.Cross Assly Tata 1210/S  TATA 1210S','St.Cross Assly Tata 1210/S  TATA 1210S','St.Cross Assly Tata 1210/S  TATA 1210S',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43','--','321 460 0157','2201','NA');
+INSERT INTO `products` VALUES
 (1203,'Y',1,'St.Cross Assly Tata 407  TATA 407.','St.Cross Assly Tata 407  TATA 407.','St.Cross Assly Tata 407  TATA 407.',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43','--','265146000102','2202','NA'),
 (1204,'Y',1,'St.Cross Assly Tata 1312/1612  TATA 1312/1612','St.Cross Assly Tata 1312/1612  TATA 1312/1612','St.Cross Assly Tata 1312/1612  TATA 1312/1612',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43','--','3274600152','2203','NA'),
 (1205,'Y',1,'St.Cross Asly Leyland 370/400  LEYLAND 370/400','St.Cross Asly Leyland 370/400  LEYLAND 370/400','St.Cross Asly Leyland 370/400  LEYLAND 370/400',135,2,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:43','2025-03-27 14:28:43','--','P 4200 1051','2204','NA'),
@@ -5351,7 +5391,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (1312,'Y',1,'2nd SPEED GEAR K-25 (46t)  LEYLAND (GBS/2A)','2nd SPEED GEAR K-25 (46t)  LEYLAND (GBS/2A)','2nd SPEED GEAR K-25 (46t)  LEYLAND (GBS/2A)',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','F-1632211','39G','NA'),
 (1313,'Y',1,'COUNTER SHAFT  TATA GB 750','COUNTER SHAFT  TATA GB 750','COUNTER SHAFT  TATA GB 750',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-09-22 13:39:53','2025-09-22 13:39:53','--','2691-2630-7913','43/7RGK','NA'),
 (1314,'Y',1,'COUNTER SHAFT (13t+13t)  TATA-SUMO','COUNTER SHAFT (13t+13t)  TATA-SUMO','COUNTER SHAFT (13t+13t)  TATA-SUMO',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','2519-2630-7901','43K','NA'),
-(1315,'Y',1,'SLEEVE (27 spl)  HIND.AMB.CAR','SLEEVE (27 spl)  HIND.AMB.CAR','SLEEVE (27 spl)  HIND.AMB.CAR',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','H-3002162','444','NA'),
+(1315,'Y',1,'SLEEVE (27 spl)  HIND.AMB.CAR','SLEEVE (27 spl)  HIND.AMB.CAR','SLEEVE (27 spl)  HIND.AMB.CAR',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','H-3002162','444','NA');
+INSERT INTO `products` VALUES
 (1316,'Y',1,'DIST.BUSH K-19 (6 Int.spl)  LEYLAND (GBS/2A)','DIST.BUSH K-19 (6 Int.spl)  LEYLAND (GBS/2A)','DIST.BUSH K-19 (6 Int.spl)  LEYLAND (GBS/2A)',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','F-0530232','58','NA'),
 (1317,'Y',1,'MAIN SHAFT-MOD (6 spl)  HIND.AMB.CAR MOD.','MAIN SHAFT-MOD (6 spl)  HIND.AMB.CAR MOD.','MAIN SHAFT-MOD (6 spl)  HIND.AMB.CAR MOD.',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','H-3038932','612A','NA'),
 (1318,'Y',1,'COUNTER SHAFT (31t+26t+21t+12t)  HIND.AMB.CAR','COUNTER SHAFT (31t+26t+21t+12t)  HIND.AMB.CAR','COUNTER SHAFT (31t+26t+21t+12t)  HIND.AMB.CAR',133,3,3,'products/category95620220923072815.png',1,3,1,NULL,'2025-03-27 14:28:42','2025-03-27 14:28:42','--','H-3020378','66','NA'),
@@ -5492,7 +5533,8 @@ INSERT INTO `products` (`id`, `active`, `ranking`, `product_name`, `display_name
 (1457,'Y',1,'5155 TATA SIGNA GB 950','5155 TATA SIGNA GB 950','5155 TATA SIGNA GB 950',153,2,3,'',1,3,NULL,NULL,'2025-11-19 17:13:35','2025-11-19 17:13:35','N/A','885426015830','5155','TATA SIGNA GB 950'),
 (1458,'Y',1,'394 FLYWHEEL RING FOR NAVISTAR','394 FLYWHEEL RING FOR NAVISTAR','394 FLYWHEEL RING FOR NAVISTAR',75,2,3,'',1,3,62,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00','N/A','N/A','394','FLYWHEEL RING FOR NAVISTAR'),
 (1459,'Y',1,'GGK43 Part For Mahindra','GGK43 Part For Mahindra','GGK43 Part For Mahindra',115,1,3,'',1,3,3,NULL,'2025-03-27 14:28:40','2025-03-27 14:28:40','N/A','0502-DA-1460N','GGK43','NA'),
-(1460,'Y',1,'Coolant 1/2 Ltr','Coolant 1/2 Ltr','Coolant 1/2 Ltr',136,2,3,'',1,3,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00','COOLANT','38200000','GGCL1/2','COOLANT'),
+(1460,'Y',1,'Coolant 1/2 Ltr','Coolant 1/2 Ltr','Coolant 1/2 Ltr',136,2,3,'',1,3,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00','COOLANT','38200000','GGCL1/2','COOLANT');
+INSERT INTO `products` VALUES
 (1461,'Y',1,'Coolant 1/2 Ltr Red','Coolant 1/2 Ltr Red','Coolant 1/2 Ltr Red',136,2,3,'',1,3,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00','COOLANT','38200000','GGCL1/2R','COOLANT'),
 (1462,'Y',1,'Coolant 1/2 Ltr Blue','Coolant 1/2 Ltr Blue','Coolant 1/2 Ltr Blue',136,2,3,'',1,3,NULL,NULL,'2025-10-16 18:03:00','2025-10-16 18:03:00','COOLANT','38200000','GGCL1/2B','COOLANT'),
 (1463,'Y',1,'Coolant 1/2 Ltr Pink','Coolant 1/2 Ltr Pink','Coolant 1/2 Ltr Pink',136,2,3,'',1,3,NULL,NULL,'2025-10-16 18:03:01','2025-10-16 18:03:01','COOLANT','38200000','GGCL1/2P','COOLANT'),
@@ -5591,7 +5633,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `beats` WRITE;
 /*!40000 ALTER TABLE `beats` DISABLE KEYS */;
-INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `country_id`, `state_id`, `district_id`, `city_id`, `created_by`, `created_at`, `updated_at`) VALUES (1,'Y','Cuttack','Cuttack',NULL,NULL,26,409,3658,1,'2022-08-01 10:49:23','2022-08-01 10:49:23'),
+INSERT INTO `beats` VALUES
+(1,'Y','Cuttack','Cuttack',NULL,NULL,26,409,3658,1,'2022-08-01 10:49:23','2022-08-01 10:49:23'),
 (2,'Y','Kolkata','Kolkata',NULL,NULL,36,648,5560,1,'2022-08-01 10:50:25','2026-01-22 12:48:18'),
 (4,'Y','Indore (Mechanic Nagar)','Indore',NULL,NULL,20,322,2972,3,'2022-08-05 06:24:16','2022-08-05 06:43:35'),
 (5,'Y','Indore (Choti Gwal Toli)','Indore (Choti Gwal Toli)',NULL,NULL,20,322,2972,3,'2022-08-05 06:28:18','2022-08-05 06:43:47'),
@@ -5859,7 +5902,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (285,'Y','Firozpur_PB','Firozpur_PB',NULL,NULL,28,444,3944,3,'2022-09-13 05:15:28','2023-06-03 11:00:51'),
 (286,'Y','Sidcul_UK','Sidcul_UK',NULL,NULL,35,630,5847,3,'2022-09-13 05:31:11','2022-09-13 05:31:11'),
 (287,'Y','Pandabeswar_WB','Pandabeswar',NULL,NULL,36,640,5459,46,'2026-01-06 14:23:15','2026-01-06 14:23:15'),
-(288,'Y','Raniganj_WB','Raniganj_WB',NULL,NULL,36,640,5464,46,'2026-01-06 14:23:14','2026-01-06 14:23:14'),
+(288,'Y','Raniganj_WB','Raniganj_WB',NULL,NULL,36,640,5464,46,'2026-01-06 14:23:14','2026-01-06 14:23:14');
+INSERT INTO `beats` VALUES
 (289,'Y','Autonagar_Hyderabad.','Autonagar_Hyderabad.',NULL,NULL,32,531,4539,62,'2025-11-26 17:11:14','2025-11-26 17:11:14'),
 (290,'Y','Sairang Road, Aizawl,','Sairang Road, Aizawl,',NULL,NULL,24,660,5814,46,'2026-01-08 14:04:46','2026-01-08 14:04:46'),
 (291,'Y','Bawngkawn, Aizawl','Bawngkawn, Aizawl',NULL,NULL,24,660,5814,46,'2026-01-08 14:04:46','2026-01-08 14:04:46'),
@@ -6157,7 +6201,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (584,'Y','Ambegaon','Ambegaon',NULL,NULL,21,377,3428,62,'2025-11-26 17:16:57','2025-11-26 17:16:57'),
 (585,'Y','Katraj','katraj',NULL,NULL,21,377,3438,3,'2022-10-01 07:06:24','2025-02-27 15:05:01'),
 (586,'Y','Batala','Batala',NULL,NULL,28,445,3946,3,'2022-10-02 17:52:25','2022-10-02 17:52:25'),
-(587,'Y','Mehsana','Mehsana',NULL,NULL,12,160,1946,62,'2025-11-26 17:44:44','2025-11-26 17:44:44'),
+(587,'Y','Mehsana','Mehsana',NULL,NULL,12,160,1946,62,'2025-11-26 17:44:44','2025-11-26 17:44:44');
+INSERT INTO `beats` VALUES
 (588,'Y','WAGHOLI','WAGHOLI',NULL,NULL,21,377,3438,62,'2025-11-26 17:16:57','2025-11-26 17:16:57'),
 (589,'Y','Gurdaspur','Gurdaspur',NULL,NULL,28,445,3948,3,'2022-10-03 19:23:37','2022-10-03 19:23:37'),
 (590,'Y','PEERAGARHI','PEERAGARHI',NULL,NULL,10,133,6043,3,'2022-10-03 19:27:35','2026-04-10 11:38:11'),
@@ -6457,7 +6502,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (885,'Y','Oodlabari_WB','Oodlabari_WB',NULL,NULL,36,647,5554,46,'2026-01-06 14:23:15','2026-03-21 10:39:43'),
 (886,'Y','Malbazar_WB','Malbazar_WB',NULL,NULL,36,647,5554,46,'2026-01-06 14:23:15','2026-03-20 10:36:27'),
 (887,'Y','Mangalwad 312024','Mangalwad',NULL,NULL,29,493,4247,3,'2023-01-30 10:45:24','2026-03-12 11:03:39'),
-(888,'Y','Magra 712148','Magra 712148',NULL,NULL,36,648,5560,46,'2026-01-06 14:23:15','2026-01-06 14:23:15'),
+(888,'Y','Magra 712148','Magra 712148',NULL,NULL,36,648,5560,46,'2026-01-06 14:23:15','2026-01-06 14:23:15');
+INSERT INTO `beats` VALUES
 (889,'Y','Baidyabati712222','Baidyabati',NULL,NULL,36,646,5993,46,'2026-01-06 14:23:15','2026-01-06 14:23:15'),
 (890,'Y','Gopalganj','Gopalganj',NULL,NULL,5,70,1224,3,'2023-02-02 10:19:26','2023-02-02 10:19:26'),
 (891,'Y','CHANGRABANDHA_WB','CHANGRABANDHA_WB',NULL,NULL,36,642,5994,46,'2026-01-06 14:23:14','2026-03-14 14:29:32'),
@@ -6752,7 +6798,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (1181,'Y','Gevrai Pin Code 431127','Gevrai Pin Code 431127',NULL,NULL,21,356,3232,3,'2023-10-20 10:52:34','2026-01-10 10:38:29'),
 (1182,'Y','Haidargarh 227301','Haidargarh 227301',NULL,NULL,34,561,5055,62,'2025-11-26 16:55:04','2025-11-26 16:55:04'),
 (1183,'Y','Pandharpur','Pandharpur',NULL,NULL,21,383,3505,62,'2025-11-26 17:16:57','2026-01-15 17:21:08'),
-(1184,'Y','Mohol','Mohol',NULL,NULL,21,383,3504,62,'2025-11-26 17:16:57','2025-11-26 17:16:57'),
+(1184,'Y','Mohol','Mohol',NULL,NULL,21,383,3504,62,'2025-11-26 17:16:57','2025-11-26 17:16:57');
+INSERT INTO `beats` VALUES
 (1185,'Y','Ayodhya_UP','Ayodhya_UP',NULL,NULL,34,679,6079,62,'2025-11-26 16:55:04','2025-11-26 16:55:04'),
 (1186,'Y','Saidpur 233304','233304',NULL,NULL,34,578,5130,62,'2025-11-26 16:58:23','2026-01-21 13:12:43'),
 (1187,'Y','Hojai','Hojai',NULL,NULL,4,53,1010,46,'2026-01-08 14:04:46','2026-01-08 14:04:46'),
@@ -7054,7 +7101,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (1829,'Y','Farrukhabad','Farrukhabad  UP-Ritesh',NULL,NULL,34,573,5112,46,'2025-02-11 16:38:14','2025-03-12 14:22:15'),
 (1830,'Y','Lucknow  -UP','Lucknow  -UP',NULL,NULL,34,597,5211,46,'2025-02-11 16:38:14','2025-03-12 12:53:50'),
 (1831,'Y','Lakhimpur  -UP 262701','Lakhimpur  -UP',NULL,NULL,34,595,5203,46,'2025-02-11 16:38:14','2025-02-18 15:58:34'),
-(1832,'Y','Palia  -UP pin 262902','Palia  -UP',NULL,NULL,34,595,5206,46,'2025-02-11 16:38:14','2025-03-12 13:42:47'),
+(1832,'Y','Palia  -UP pin 262902','Palia  -UP',NULL,NULL,34,595,5206,46,'2025-02-11 16:38:14','2025-03-12 13:42:47');
+INSERT INTO `beats` VALUES
 (1833,'Y','Gola Pin Code 262802','Gola Pin Code 262802',NULL,NULL,34,595,5201,46,'2025-02-11 16:38:14','2025-03-12 14:45:15'),
 (1834,'Y','Sitapur  -UP pin 261001','Sitapur  -UP',NULL,NULL,34,620,5311,46,'2025-02-11 16:38:14','2025-03-12 14:07:52'),
 (1857,'Y','Gadarianpurwa _UP_Ritesh','Gadarianpurwa _UP_Ritesh',NULL,NULL,34,591,5187,46,'2025-02-11 16:38:14','2025-03-12 12:32:09'),
@@ -7341,7 +7389,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (3800,'Y','Katraj','katraj',NULL,NULL,21,377,3438,46,'2025-02-11 16:46:38','2025-02-27 15:04:37'),
 (3828,'Y','Yawatmal','Yawatmal',NULL,NULL,21,387,3545,46,'2025-02-11 16:46:38','2025-02-13 18:19:50'),
 (3859,'Y','Nagpur','Nagpur',NULL,NULL,21,370,3358,46,'2025-02-11 16:46:39','2025-02-11 16:46:39'),
-(3985,'Y','CHAPRA','CHAPRA',NULL,NULL,5,89,1485,46,'2025-02-11 16:46:39','2025-02-18 12:37:46'),
+(3985,'Y','CHAPRA','CHAPRA',NULL,NULL,5,89,1485,46,'2025-02-11 16:46:39','2025-02-18 12:37:46');
+INSERT INTO `beats` VALUES
 (4059,'Y','Mori Gate','Mori Gate',NULL,NULL,10,128,5852,46,'2025-02-11 16:47:52','2025-02-18 13:04:51'),
 (4068,'Y','Raniganj_WB','Raniganj_WB',NULL,NULL,36,640,5464,46,'2025-02-11 16:47:52','2025-02-18 11:06:28'),
 (4072,'Y','Punjabi Bagh','Punjabi Bagh',NULL,NULL,10,138,1790,46,'2025-02-11 16:47:52','2025-02-18 16:02:23'),
@@ -7642,7 +7691,8 @@ INSERT INTO `beats` (`id`, `active`, `beat_name`, `description`, `region_id`, `c
 (5473,'Y','Paithan_MH','Paithan_MH',NULL,NULL,21,355,3223,46,'2026-01-08 10:51:33','2026-01-22 15:22:45'),
 (5474,'Y','Pailapool','Pailapool',NULL,NULL,4,35,892,46,'2026-01-09 13:58:27','2026-01-09 13:58:27'),
 (5475,'Y','Parli vaijnath','parli vaijnath',NULL,NULL,21,356,3230,46,'2026-01-13 10:01:16','2026-01-13 10:01:16'),
-(5476,'Y','Khutahan','Khutahan',NULL,NULL,34,586,5162,46,'2026-01-15 11:37:32','2026-01-15 12:10:50'),
+(5476,'Y','Khutahan','Khutahan',NULL,NULL,34,586,5162,46,'2026-01-15 11:37:32','2026-01-15 12:10:50');
+INSERT INTO `beats` VALUES
 (5477,'Y','Mogra','Mogra',NULL,NULL,36,646,6012,46,'2026-01-16 10:37:44','2026-01-20 15:15:05'),
 (5478,'Y','Surapur','Surapur',NULL,NULL,34,622,5319,46,'2026-01-17 10:32:33','2026-01-17 10:32:33'),
 (5479,'Y','Partur','partur',NULL,NULL,21,365,3325,46,'2026-01-19 10:57:56','2026-01-19 10:57:56'),
@@ -7745,7 +7795,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `cities` WRITE;
 /*!40000 ALTER TABLE `cities` DISABLE KEYS */;
-INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, `updated_by`, `state_id`, `deleted_at`, `grade`, `created_at`, `updated_at`) VALUES (1,'Y','salon',610,NULL,46,NULL,NULL,'','2020-09-02 12:47:24','2026-03-21 08:18:49'),
+INSERT INTO `cities` VALUES
+(1,'Y','salon',610,NULL,46,NULL,NULL,'','2020-09-02 12:47:24','2026-03-21 08:18:49'),
 (2,'Y','Agali',2,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (3,'Y','Amadagur',2,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (4,'Y','Amarapuram',2,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
@@ -8096,7 +8147,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (349,'Y','Vissannapeta',7,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (350,'Y','Vuyyuru',7,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (351,'Y','Adoni',8,NULL,NULL,2,NULL,'C','2022-08-16 12:21:59','2022-08-16 12:21:59'),
-(352,'Y','Allagadda',8,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
+(352,'Y','Allagadda',8,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24');
+INSERT INTO `cities` VALUES
 (353,'Y','Alur AP',8,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (354,'Y','Aspari',8,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (355,'Y','Atmakur AP.',8,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
@@ -8446,7 +8498,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (699,'Y','Gyawe Purang',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (700,'Y','Khenewa',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (701,'Y','Lada',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
-(702,'Y','Pakke Kessang',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
+(702,'Y','Pakke Kessang',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24');
+INSERT INTO `cities` VALUES
 (703,'Y','Pipu-Dipu',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (704,'Y','Pizirang',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
 (705,'Y','Richukrong',18,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:24','2020-09-02 12:47:24'),
@@ -8802,7 +8855,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (1055,'Y','Forbesganj',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1056,'Y','Jokihat',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1057,'Y','Kursakatta',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
-(1058,'Y','Narpatganj',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
+(1058,'Y','Narpatganj',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26');
+INSERT INTO `cities` VALUES
 (1059,'Y','Palasi',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1060,'Y','Raniganj BH',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1061,'Y','Sikti',59,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
@@ -9153,7 +9207,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (1406,'Y','Ghoswari',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1407,'Y','Khusrupur',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1408,'Y','Maner',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
-(1409,'Y','Masaurhi',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
+(1409,'Y','Masaurhi',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26');
+INSERT INTO `cities` VALUES
 (1410,'Y','Mokameh',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1411,'Y','Naubatpur',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1412,'Y','Paliganj',84,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
@@ -9502,7 +9557,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (1755,'Y','Gandhi Nagar',129,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1756,'Y','Mayur Vihar',129,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1757,'Y','Preet Vihar',129,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
-(1758,'Y','Chanakya Puri',130,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
+(1758,'Y','Chanakya Puri',130,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26');
+INSERT INTO `cities` VALUES
 (1759,'Y','Delhi Cantonment',130,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1760,'Y','New Delhi',130,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
 (1761,'Y','Vasant Vihar',130,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:26','2020-09-02 12:47:26'),
@@ -9852,7 +9908,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (2105,'Y','Sampla',191,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27'),
 (2106,'Y','Dabwali',192,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27'),
 (2107,'Y','Ellenabad',192,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27'),
-(2108,'Y','Rania HR',192,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27'),
+(2108,'Y','Rania HR',192,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27');
+INSERT INTO `cities` VALUES
 (2109,'Y','Sirsa',192,NULL,NULL,13,NULL,'B','2022-08-16 12:21:58','2022-08-16 12:21:58'),
 (2110,'Y','Ganaur',193,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27'),
 (2111,'Y','Gohana',193,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:27','2020-09-02 12:47:27'),
@@ -10201,7 +10258,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (2454,'Y','Karmatanr Vidyasagar',241,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2455,'Y','Kundhit',241,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2456,'Y','Nala',241,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
-(2457,'Y','Narayanpur',241,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
+(2457,'Y','Narayanpur',241,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28');
+INSERT INTO `cities` VALUES
 (2458,'Y','Erki  Tamar Ii',242,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2459,'Y','Karra',242,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2460,'Y','Khunti',242,NULL,NULL,16,NULL,'C','2022-08-16 12:21:58','2022-08-16 12:21:58'),
@@ -10548,7 +10606,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (2801,'Y','Quilandy',293,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2802,'Y','Vadakara',293,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2803,'Y','Ernad',294,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
-(2804,'Y','Malappuram',294,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
+(2804,'Y','Malappuram',294,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28');
+INSERT INTO `cities` VALUES
 (2805,'Y','Nilambur',294,NULL,NULL,18,NULL,'C','2022-08-16 12:21:58','2022-08-16 12:21:58'),
 (2806,'Y','Perinthalmanna',294,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
 (2807,'Y','Ponnani',294,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:28','2020-09-02 12:47:28'),
@@ -10898,7 +10957,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (3151,'Y','Deosar',347,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29'),
 (3152,'Y','Singrauli',347,NULL,NULL,20,NULL,'B','2022-08-16 12:21:58','2022-08-16 12:21:58'),
 (3153,'Y','Baldeogarh',348,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29'),
-(3154,'Y','Jatara',348,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29'),
+(3154,'Y','Jatara',348,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29');
+INSERT INTO `cities` VALUES
 (3155,'Y','Khargapur',348,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29'),
 (3156,'Y','Mohangarh',348,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29'),
 (3157,'Y','Niwari',348,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:29','2020-09-02 12:47:29'),
@@ -11248,7 +11308,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (3501,'Y','Madha',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3502,'Y','Malshiras',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3503,'Y','Mangalwedha',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
-(3504,'Y','Mohol',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
+(3504,'Y','Mohol',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30');
+INSERT INTO `cities` VALUES
 (3505,'Y','Pandharpur',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3506,'Y','Sangole',383,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3507,'Y','Solapur',383,NULL,NULL,21,NULL,'A','2022-08-16 12:21:57','2022-08-16 12:21:57'),
@@ -11593,7 +11654,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (3846,'Y','Raighar',425,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3847,'Y','Tentulikhunti',425,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3848,'Y','Umarkote',425,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
-(3849,'Y','Bhapur',426,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
+(3849,'Y','Bhapur',426,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30');
+INSERT INTO `cities` VALUES
 (3850,'Y','Dasapalla',426,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3851,'Y','Gania',426,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
 (3852,'Y','Khandapada',426,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:30','2020-09-02 12:47:30'),
@@ -11942,7 +12004,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (4195,'Y','Peepalkhoont',486,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4196,'Y','Pratapgarh RJ',486,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4197,'Y','Amet',487,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
-(4198,'Y','Bhim',487,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
+(4198,'Y','Bhim',487,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31');
+INSERT INTO `cities` VALUES
 (4199,'Y','Deogarh',487,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4200,'Y','Kumbhalgarh',487,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4201,'Y','Nathdwara',487,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
@@ -12285,7 +12348,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (4538,'Y','Himayathnagar',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4539,'Y','Hyderabad',531,NULL,NULL,32,NULL,'A','2022-08-16 12:21:57','2022-08-16 12:21:57'),
 (4540,'Y','Khairatabad',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
-(4541,'Y','Maredpalle',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
+(4541,'Y','Maredpalle',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31');
+INSERT INTO `cities` VALUES
 (4542,'Y','Musheerabad',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4543,'Y','Nampally',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4544,'Y','Saidabad',531,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
@@ -12629,7 +12693,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (4882,'Y','Ranga Reddy',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4883,'Y','Saroornagar',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4884,'Y','Serilingampally',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
-(4885,'Y','Shabad',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
+(4885,'Y','Shabad',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31');
+INSERT INTO `cities` VALUES
 (4886,'Y','Shamirpet',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4887,'Y','Shamshabad',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
 (4888,'Y','Shankarpalle',538,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:31','2020-09-02 12:47:31'),
@@ -12976,7 +13041,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (5229,'Y','Chhata',602,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5230,'Y','Mahavan',602,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5231,'Y','Mat',602,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
-(5232,'Y','Mathura',602,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
+(5232,'Y','Mathura',602,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33');
+INSERT INTO `cities` VALUES
 (5233,'Y','Ghosi',603,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5234,'Y','Madhuban',603,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5235,'Y','Mau',603,NULL,NULL,34,NULL,'C','2022-08-16 12:21:57','2022-08-16 12:21:57'),
@@ -13320,7 +13386,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (5573,'Y','Manikchak',649,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5574,'Y','Ratua   I',649,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5575,'Y','Ratua   Ii',649,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
-(5576,'Y','Beldanga   I',650,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
+(5576,'Y','Beldanga   I',650,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33');
+INSERT INTO `cities` VALUES
 (5577,'Y','Beldanga   Ii',650,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5578,'Y','Berhampore',650,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
 (5579,'Y','Bhagwangola   I',650,NULL,NULL,NULL,NULL,'','2020-09-02 12:47:33','2020-09-02 12:47:33'),
@@ -13664,7 +13731,8 @@ INSERT INTO `cities` (`id`, `active`, `city_name`, `district_id`, `created_by`, 
 (5925,'Y','Barajamda',253,1,NULL,NULL,NULL,'','2022-11-07 12:19:26','2022-11-07 12:19:26'),
 (5926,'Y','Manchar',377,1,NULL,NULL,NULL,'','2022-11-08 11:50:54','2022-11-08 11:50:54'),
 (5927,'Y','NARAYANGAON',377,1,NULL,NULL,NULL,'','2022-11-08 11:54:44','2022-11-08 11:54:44'),
-(5929,'Y','SWAROOPGANJ',490,1,1,NULL,NULL,'','2022-11-08 12:23:52','2022-11-08 12:28:43'),
+(5929,'Y','SWAROOPGANJ',490,1,1,NULL,NULL,'','2022-11-08 12:23:52','2022-11-08 12:28:43');
+INSERT INTO `cities` VALUES
 (5931,'Y','Salawatiya',467,1,NULL,NULL,NULL,'','2022-11-08 12:52:22','2022-11-08 12:52:22'),
 (5932,'Y','Suntikoppa',273,3,NULL,NULL,NULL,'','2022-11-09 04:46:32','2022-11-09 04:46:32'),
 (5933,'Y','Kushalnagar',273,3,NULL,NULL,NULL,'','2022-11-09 04:48:29','2022-11-09 04:48:29'),
@@ -13922,7 +13990,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `pincodes` WRITE;
 /*!40000 ALTER TABLE `pincodes` DISABLE KEYS */;
-INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y','744101',1,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
+INSERT INTO `pincodes` VALUES
+(1,'Y','744101',1,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (2,'Y','515311',2,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (3,'Y','515556',3,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (4,'Y','515281',4,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
@@ -14332,7 +14401,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (408,'Y','524322',408,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (409,'Y','524404',409,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (410,'Y','524142',410,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
-(411,'Y','524305',411,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
+(411,'Y','524305',411,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09');
+INSERT INTO `pincodes` VALUES
 (412,'Y','524341',412,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (413,'Y','524412',413,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
 (414,'Y','524403',414,2,NULL,NULL,'2020-09-02 12:48:09','2020-09-02 12:48:09'),
@@ -14740,7 +14810,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (816,'Y','782121',1003,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
 (817,'Y','782127',1004,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
 (818,'Y','99782105',1005,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
-(819,'Y','782001',1006,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
+(819,'Y','782001',1006,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10');
+INSERT INTO `pincodes` VALUES
 (820,'Y','782105',1007,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
 (821,'Y','782123',1008,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
 (822,'Y','782440',1009,2,NULL,NULL,'2020-09-02 12:48:10','2020-09-02 12:48:10'),
@@ -15139,7 +15210,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (1215,'Y','804451',1402,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1216,'Y','801105',1403,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1217,'Y','801102',1404,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
-(1218,'Y','99803201',1405,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
+(1218,'Y','99803201',1405,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13');
+INSERT INTO `pincodes` VALUES
 (1219,'Y','803112',1406,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1220,'Y','803202',1407,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1221,'Y','99801108',1408,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
@@ -15536,7 +15608,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (1612,'Y','403705',1801,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1613,'Y','403708',1802,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1614,'Y','403704',1803,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
-(1615,'Y','380001',1804,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
+(1615,'Y','380001',1804,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13');
+INSERT INTO `pincodes` VALUES
 (1616,'Y','382220',1805,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1617,'Y','382430',1806,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
 (1618,'Y','382120',1807,2,NULL,NULL,'2020-09-02 12:48:13','2020-09-02 12:48:13'),
@@ -15934,7 +16007,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (2010,'Y','171205',2199,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2011,'Y','171218',2200,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2012,'Y','171202',2201,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
-(2013,'Y','171213',2202,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
+(2013,'Y','171213',2202,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15');
+INSERT INTO `pincodes` VALUES
 (2014,'Y','172021',2203,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2015,'Y','171210',2204,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2016,'Y','172201',2205,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
@@ -16331,7 +16405,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (2407,'Y','591304',2600,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2408,'Y','590001',2601,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2409,'Y','591201',2602,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
-(2410,'Y','591307',2603,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
+(2410,'Y','591307',2603,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15');
+INSERT INTO `pincodes` VALUES
 (2411,'Y','591309',2604,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2412,'Y','591302',2605,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2413,'Y','591126',2606,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
@@ -16729,7 +16804,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (2806,'Y','451115',3000,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2807,'Y','451444',3001,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2808,'Y','451331',3002,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
-(2809,'Y','451335',3003,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
+(2809,'Y','451335',3003,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15');
+INSERT INTO `pincodes` VALUES
 (2810,'Y','451332',3004,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2811,'Y','451228',3005,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
 (2812,'Y','451001',3006,2,NULL,NULL,'2020-09-02 12:48:15','2020-09-02 12:48:15'),
@@ -17127,7 +17203,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (3204,'Y','422103',3399,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3205,'Y','422211',3400,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3206,'Y','422212',3401,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
-(3207,'Y','423401',3402,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
+(3207,'Y','423401',3402,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17');
+INSERT INTO `pincodes` VALUES
 (3208,'Y','413504',3403,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3209,'Y','413507',3404,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3210,'Y','413608',3405,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
@@ -17525,7 +17602,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (3602,'Y','757039',3834,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3603,'Y','757022',3835,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3604,'Y','757038',3836,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
-(3605,'Y','757053',3837,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
+(3605,'Y','757053',3837,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17');
+INSERT INTO `pincodes` VALUES
 (3606,'Y','757041',3838,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3607,'Y','764077',3839,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
 (3608,'Y','764072',3840,2,NULL,NULL,'2020-09-02 12:48:17','2020-09-02 12:48:17'),
@@ -17924,7 +18002,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (4001,'Y','304801',4233,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4002,'Y','304505',4234,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4003,'Y','304001',4235,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
-(4004,'Y','304024',4236,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
+(4004,'Y','304024',4236,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20');
+INSERT INTO `pincodes` VALUES
 (4005,'Y','313003',4237,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4006,'Y','313705',4238,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4007,'Y','313708',4239,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
@@ -18322,7 +18401,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (4399,'Y','99507115',4635,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4400,'Y','507302',4636,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4401,'Y','507165',4637,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
-(4402,'Y','507303',4638,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
+(4402,'Y','507303',4638,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20');
+INSERT INTO `pincodes` VALUES
 (4403,'Y','507122',4639,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4404,'Y','507167',4640,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
 (4405,'Y','507123',4641,2,NULL,NULL,'2020-09-02 12:48:20','2020-09-02 12:48:20'),
@@ -18719,7 +18799,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (4796,'Y','208002',5056,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
 (4797,'Y','225205',5057,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
 (4798,'Y','225409',5058,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
-(4799,'Y','225207',5059,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
+(4799,'Y','225207',5059,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21');
+INSERT INTO `pincodes` VALUES
 (4800,'Y','243301',5060,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
 (4801,'Y','243201',5061,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
 (4802,'Y','243001',5062,2,NULL,NULL,'2020-09-02 12:48:21','2020-09-02 12:48:21'),
@@ -19117,7 +19198,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (5194,'Y','713147',5454,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
 (5195,'Y','713145',5455,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
 (5196,'Y','713146',5456,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
-(5197,'Y','99713146',5457,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
+(5197,'Y','99713146',5457,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22');
+INSERT INTO `pincodes` VALUES
 (5198,'Y','713321',5458,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
 (5199,'Y','713346',5459,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
 (5200,'Y','713405',5460,2,NULL,NULL,'2020-09-02 12:48:22','2020-09-02 12:48:22'),
@@ -19515,7 +19597,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (5596,'Y','110027',1792,1,1,NULL,'2022-06-25 03:34:43','2022-06-25 03:52:04'),
 (5597,'Y','110028',1760,1,1,NULL,'2022-06-25 03:34:52','2022-06-25 03:51:12'),
 (5598,'Y','110029',1760,1,1,NULL,'2022-06-25 03:35:02','2022-06-25 03:50:57'),
-(5599,'Y','110030',1760,1,1,NULL,'2022-06-25 03:35:10','2022-06-25 03:50:30'),
+(5599,'Y','110030',1760,1,1,NULL,'2022-06-25 03:35:10','2022-06-25 03:50:30');
+INSERT INTO `pincodes` VALUES
 (5600,'Y','110031',1760,1,1,NULL,'2022-06-25 03:35:19','2022-06-25 03:48:42'),
 (5601,'Y','110032',1767,1,NULL,NULL,'2022-06-25 04:18:13','2022-06-25 04:18:13'),
 (5602,'Y','110033',1771,1,NULL,NULL,'2022-06-25 04:18:57','2022-06-25 04:18:57'),
@@ -19914,7 +19997,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (6161,'Y','700090',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
 (6162,'Y','700040',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
 (6163,'Y','700087',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
-(6164,'Y','700094',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
+(6164,'Y','700094',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31');
+INSERT INTO `pincodes` VALUES
 (6165,'Y','700009',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
 (6166,'Y','700041',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
 (6167,'Y','700004',5560,3,NULL,NULL,'2022-08-24 10:54:31','2022-08-24 10:54:31'),
@@ -20313,7 +20397,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (6560,'Y','140802',3939,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6561,'Y','140901',3939,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6562,'Y','141302',3959,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
-(6563,'Y','141305',3959,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
+(6563,'Y','141305',3959,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50');
+INSERT INTO `pincodes` VALUES
 (6564,'Y','141306',3959,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6565,'Y','141307',3959,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6566,'Y','141308',3959,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
@@ -20712,7 +20797,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (6959,'Y','212601',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6960,'Y','212621',5127,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6961,'Y','212622',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
-(6962,'Y','212631',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
+(6962,'Y','212631',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50');
+INSERT INTO `pincodes` VALUES
 (6963,'Y','212641',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6964,'Y','212645',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
 (6965,'Y','212652',5115,3,NULL,NULL,'2022-08-25 11:23:50','2022-08-25 11:23:50'),
@@ -21111,7 +21197,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (7358,'Y','242420',5293,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7359,'Y','242421',5293,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7360,'Y','242473',5014,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
-(7361,'Y','243002',5062,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
+(7361,'Y','243002',5062,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51');
+INSERT INTO `pincodes` VALUES
 (7362,'Y','243122',5062,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7363,'Y','243123',5062,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7364,'Y','243124',5062,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
@@ -21510,7 +21597,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (7757,'Y','284402',5207,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7758,'Y','284404',5207,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7759,'Y','284406',5207,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
-(7760,'Y','284407',5207,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
+(7760,'Y','284407',5207,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51');
+INSERT INTO `pincodes` VALUES
 (7761,'Y','285121',5156,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7762,'Y','285122',5156,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (7763,'Y','285124',5156,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
@@ -21909,7 +21997,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (8157,'Y','321206',4163,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (8158,'Y','321207',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (8159,'Y','321208',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
-(8160,'Y','321209',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
+(8160,'Y','321209',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51');
+INSERT INTO `pincodes` VALUES
 (8161,'Y','321210',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (8162,'Y','321211',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
 (8163,'Y','321301',4047,3,NULL,NULL,'2022-08-25 11:23:51','2022-08-25 11:23:51'),
@@ -22308,7 +22397,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (8556,'Y','342302',5880,3,3,NULL,'2022-08-25 11:23:52','2022-09-30 07:23:35'),
 (8557,'Y','342305',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8558,'Y','342306',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
-(8559,'Y','342307',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
+(8559,'Y','342307',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52');
+INSERT INTO `pincodes` VALUES
 (8560,'Y','342308',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8561,'Y','342309',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8562,'Y','342310',4157,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
@@ -22707,7 +22797,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (8955,'Y','382250',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8956,'Y','382255',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8957,'Y','382260',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
-(8958,'Y','382265',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
+(8958,'Y','382265',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52');
+INSERT INTO `pincodes` VALUES
 (8959,'Y','382270',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8960,'Y','382308',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (8961,'Y','382310',1804,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
@@ -23106,7 +23197,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (9354,'Y','394320',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (9355,'Y','394325',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (9356,'Y','394326',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
-(9357,'Y','394330',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
+(9357,'Y','394330',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52');
+INSERT INTO `pincodes` VALUES
 (9358,'Y','394335',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (9359,'Y','394340',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
 (9360,'Y','394345',2010,3,NULL,NULL,'2022-08-25 11:23:52','2022-08-25 11:23:52'),
@@ -23505,7 +23597,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (9753,'Y','416117',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (9754,'Y','416119',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (9755,'Y','416120',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
-(9756,'Y','416121',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
+(9756,'Y','416121',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53');
+INSERT INTO `pincodes` VALUES
 (9757,'Y','416122',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (9758,'Y','416130',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (9759,'Y','416132',3334,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
@@ -23902,7 +23995,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (10150,'Y','442308',3524,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10151,'Y','442310',3524,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10152,'Y','442703',3285,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
-(10153,'Y','442912',3285,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
+(10153,'Y','442912',3285,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53');
+INSERT INTO `pincodes` VALUES
 (10154,'Y','443102',3246,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10155,'Y','443104',3246,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10156,'Y','443105',3246,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
@@ -24296,7 +24390,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (10544,'Y','484886',3123,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10545,'Y','485002',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10546,'Y','485005',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
-(10547,'Y','485111',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
+(10547,'Y','485111',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53');
+INSERT INTO `pincodes` VALUES
 (10548,'Y','485114',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10549,'Y','485116',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
 (10550,'Y','485221',3102,3,NULL,NULL,'2022-08-25 11:23:53','2022-08-25 11:23:53'),
@@ -24697,7 +24792,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (10945,'Y','520016',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (10946,'Y','520050',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (10947,'Y','521002',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
-(10948,'Y','521003',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
+(10948,'Y','521003',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54');
+INSERT INTO `pincodes` VALUES
 (10949,'Y','521102',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (10950,'Y','521104',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (10951,'Y','521106',322,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
@@ -25096,7 +25192,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (11344,'Y','533014',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11345,'Y','533016',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11346,'Y','533104',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
-(11347,'Y','533105',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
+(11347,'Y','533105',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54');
+INSERT INTO `pincodes` VALUES
 (11348,'Y','533106',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11349,'Y','533124',141,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11350,'Y','533125',669,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
@@ -25492,7 +25589,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (11740,'Y','571175',2717,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11741,'Y','571176',2717,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11742,'Y','571177',2717,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
-(11743,'Y','571178',2627,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
+(11743,'Y','571178',2627,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54');
+INSERT INTO `pincodes` VALUES
 (11744,'Y','571181',2717,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11745,'Y','571182',2717,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (11746,'Y','571183',2717,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
@@ -25886,7 +25984,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (12134,'Y','583226',2610,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (12135,'Y','583228',2610,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (12136,'Y','583230',2704,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
-(12137,'Y','583233',2724,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
+(12137,'Y','583233',2724,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54');
+INSERT INTO `pincodes` VALUES
 (12138,'Y','583234',2724,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (12139,'Y','583235',2724,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
 (12140,'Y','583237',2610,3,NULL,NULL,'2022-08-25 11:23:54','2022-08-25 11:23:54'),
@@ -26280,7 +26379,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (12528,'Y','591284',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12529,'Y','591285',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12530,'Y','591286',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
-(12531,'Y','591287',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
+(12531,'Y','591287',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55');
+INSERT INTO `pincodes` VALUES
 (12532,'Y','591288',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12533,'Y','591289',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12534,'Y','591290',2601,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
@@ -26673,8 +26773,9 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (12921,'Y','609311',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12922,'Y','609312',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12923,'Y','609314',4478,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
-(12924,'Y','609401',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55');
-INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (12925,'Y','609403',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
+(12924,'Y','609401',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
+(12925,'Y','609403',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55');
+INSERT INTO `pincodes` VALUES
 (12926,'Y','609404',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12927,'Y','609406',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
 (12928,'Y','609501',4381,3,NULL,NULL,'2022-08-25 11:23:55','2022-08-25 11:23:55'),
@@ -27068,7 +27169,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (13317,'Y','700132',5872,3,NULL,NULL,'2022-09-26 23:01:02','2022-09-26 23:01:02'),
 (13318,'Y','781316',881,3,NULL,NULL,'2022-09-26 23:20:50','2022-09-26 23:20:50'),
 (13319,'Y','781313',881,3,NULL,NULL,'2022-09-26 23:22:37','2022-09-26 23:22:37'),
-(13320,'Y','123106',2102,3,NULL,NULL,'2022-09-27 07:13:31','2022-09-27 07:13:31'),
+(13320,'Y','123106',2102,3,NULL,NULL,'2022-09-27 07:13:31','2022-09-27 07:13:31');
+INSERT INTO `pincodes` VALUES
 (13321,'Y','231217',5315,3,NULL,NULL,'2022-09-27 07:18:28','2022-09-27 07:18:28'),
 (13322,'Y','231205',5874,3,NULL,NULL,'2022-09-27 22:37:49','2022-09-27 22:37:49'),
 (13323,'Y','755043',3723,3,NULL,NULL,'2022-09-28 22:24:23','2022-09-28 22:24:23'),
@@ -27462,7 +27564,8 @@ INSERT INTO `pincodes` (`id`, `active`, `pincode`, `city_id`, `created_by`, `upd
 (13722,'Y','788151',947,46,NULL,NULL,'2026-02-10 06:40:11','2026-02-10 06:40:11'),
 (13723,'Y','721152',5664,46,NULL,NULL,'2026-02-21 04:40:52','2026-02-21 04:40:52'),
 (13724,'Y','783126',936,46,NULL,NULL,'2026-02-24 08:30:37','2026-02-24 08:30:37'),
-(13727,'Y','332709',6189,46,NULL,NULL,'2026-03-20 06:26:51','2026-03-20 06:26:51'),
+(13727,'Y','332709',6189,46,NULL,NULL,'2026-03-20 06:26:51','2026-03-20 06:26:51');
+INSERT INTO `pincodes` VALUES
 (13728,'Y','785001',950,46,NULL,NULL,'2026-03-21 08:54:13','2026-03-21 08:54:13'),
 (13729,'Y','785613',942,46,NULL,NULL,'2026-03-24 07:06:11','2026-03-24 07:06:11'),
 (13731,'Y','733121',6191,46,NULL,NULL,'2026-03-26 10:07:40','2026-03-26 10:07:40'),
@@ -27481,7 +27584,8 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 SET @OLD_AUTOCOMMIT=@@AUTOCOMMIT, @@AUTOCOMMIT=0;
 LOCK TABLES `sales_targets` WRITE;
 /*!40000 ALTER TABLE `sales_targets` DISABLE KEYS */;
-INSERT INTO `sales_targets` (`id`, `active`, `userid`, `startdate`, `enddate`, `amount`, `achievement`, `created_by`, `updated_by`, `deleted_at`, `created_at`, `updated_at`) VALUES (1,'Y',6,'2022-08-01 00:00:00','2022-08-31 00:00:00',100000.00,0.00,3,NULL,NULL,'2022-08-01 05:23:39','2022-08-01 05:23:39'),
+INSERT INTO `sales_targets` VALUES
+(1,'Y',6,'2022-08-01 00:00:00','2022-08-31 00:00:00',100000.00,0.00,3,NULL,NULL,'2022-08-01 05:23:39','2022-08-01 05:23:39'),
 (2,'Y',7,'2022-08-01 00:00:00','2022-08-31 00:00:00',100000.00,0.00,3,NULL,NULL,'2022-08-01 05:23:53','2022-08-01 05:23:53'),
 (4,'Y',5,'2022-08-01 00:00:00','2022-08-31 00:00:00',500000.00,0.00,3,NULL,NULL,'2022-08-04 06:57:49','2022-08-04 06:57:49'),
 (6,'Y',5,'2022-09-01 00:00:00','2022-09-30 00:00:00',100000.00,0.00,3,NULL,NULL,'2022-08-04 06:58:32','2022-08-04 06:58:32'),
@@ -27502,4 +27606,4 @@ SET AUTOCOMMIT=@OLD_AUTOCOMMIT;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*M!100616 SET NOTE_VERBOSITY=@OLD_NOTE_VERBOSITY */;
 
--- Dump completed on 2026-06-30 17:52:36
+-- Dump completed on 2026-06-30 19:52:09
